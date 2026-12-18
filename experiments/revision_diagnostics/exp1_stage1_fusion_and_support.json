@@ -1,0 +1,873 @@
+{
+  "logistic_meta_weights": {
+    "features": [
+      "log_c",
+      "log_r",
+      "logit_q",
+      "has_paired"
+    ],
+    "weights": [
+      2.349868,
+      1.774187,
+      0.760345,
+      -2.137796
+    ],
+    "bias": 2.177583,
+    "n_val_tracks": 939,
+    "n_val_pos": 169
+  },
+  "splits": {
+    "val_varied": {
+      "b0": {
+        "label": "Local SceneDiff (B0)",
+        "scene_ap": {
+          "ap_a": 44.6305,
+          "ap_b": 55.3559,
+          "delta": -10.7255,
+          "ci95": [
+            -15.7512,
+            -5.2424
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 34.0151,
+          "ap_b": 44.5009,
+          "delta": -10.4857,
+          "ci95": [
+            -15.126,
+            -5.2653
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "t1": {
+        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "scene_ap": {
+          "ap_a": 55.3559,
+          "ap_b": 55.3559,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 44.5009,
+          "ap_b": 44.5009,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "ds_norm": {
+        "label": "Dempster combination (normalized base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 53.3123,
+          "ap_b": 55.3559,
+          "delta": -2.0436,
+          "ci95": [
+            -3.6443,
+            -0.7557
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 43.1562,
+          "ap_b": 44.5009,
+          "delta": -1.3446,
+          "ci95": [
+            -2.6973,
+            -0.1681
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "ds_clip": {
+        "label": "Dempster combination (clipped base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 49.6048,
+          "ap_b": 55.3559,
+          "delta": -5.7512,
+          "ci95": [
+            -10.0777,
+            -1.837
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 38.7532,
+          "ap_b": 44.5009,
+          "delta": -5.7477,
+          "ci95": [
+            -9.6558,
+            -1.8379
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "log_meta": {
+        "label": "Val-fitted L2 logistic meta-fusion",
+        "scene_ap": {
+          "ap_a": 54.7454,
+          "ap_b": 55.3559,
+          "delta": -0.6105,
+          "ci95": [
+            -2.4108,
+            1.1567
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 43.1599,
+          "ap_b": 44.5009,
+          "delta": -1.3409,
+          "ci95": [
+            -2.761,
+            0.4742
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "raw_L": {
+        "label": "Unnormalized frame count L_{p,v}",
+        "scene_ap": {
+          "ap_a": 54.4815,
+          "ap_b": 55.3559,
+          "delta": -0.8744,
+          "ci95": [
+            -2.172,
+            0.659
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 43.0575,
+          "ap_b": 44.5009,
+          "delta": -1.4434,
+          "ci95": [
+            -3.0875,
+            0.2273
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "tot_norm": {
+        "label": "Total-video normalized (L1+L2)/(T1+T2)",
+        "scene_ap": {
+          "ap_a": 54.6539,
+          "ap_b": 55.3559,
+          "delta": -0.7021,
+          "ci95": [
+            -2.1295,
+            0.6042
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 43.8922,
+          "ap_b": 44.5009,
+          "delta": -0.6087,
+          "ci95": [
+            -1.8904,
+            0.5543
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "sum_cap": {
+        "label": "Capped two-visit sum min(1, r1+r2)",
+        "scene_ap": {
+          "ap_a": 55.2492,
+          "ap_b": 55.3559,
+          "delta": -0.1067,
+          "ci95": [
+            -1.0275,
+            0.8009
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 44.3995,
+          "ap_b": 44.5009,
+          "delta": -0.1013,
+          "ci95": [
+            -0.9134,
+            0.7509
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "max_visit": {
+        "label": "Max-visit support max(r1, r2)",
+        "scene_ap": {
+          "ap_a": 55.419,
+          "ap_b": 55.3559,
+          "delta": 0.0631,
+          "ci95": [
+            -0.2892,
+            0.3108
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 44.5576,
+          "ap_b": 44.5009,
+          "delta": 0.0568,
+          "ci95": [
+            -0.2017,
+            0.3568
+          ],
+          "ci_includes_zero": true
+        }
+      }
+    },
+    "val_kitchen": {
+      "b0": {
+        "label": "Local SceneDiff (B0)",
+        "scene_ap": {
+          "ap_a": 15.1055,
+          "ap_b": 31.4346,
+          "delta": -16.3291,
+          "ci95": [
+            -23.2165,
+            -7.83
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 10.629,
+          "ap_b": 20.4352,
+          "delta": -9.8062,
+          "ci95": [
+            -17.5079,
+            -2.9968
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "t1": {
+        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "scene_ap": {
+          "ap_a": 31.4346,
+          "ap_b": 31.4346,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.4352,
+          "ap_b": 20.4352,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "ds_norm": {
+        "label": "Dempster combination (normalized base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 32.0039,
+          "ap_b": 31.4346,
+          "delta": 0.5693,
+          "ci95": [
+            -0.9062,
+            2.2383
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.5212,
+          "ap_b": 20.4352,
+          "delta": 0.086,
+          "ci95": [
+            -2.0179,
+            1.8669
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "ds_clip": {
+        "label": "Dempster combination (clipped base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 26.261,
+          "ap_b": 31.4346,
+          "delta": -5.1737,
+          "ci95": [
+            -12.1965,
+            0.7816
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 17.4521,
+          "ap_b": 20.4352,
+          "delta": -2.9831,
+          "ci95": [
+            -8.8748,
+            0.9458
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "log_meta": {
+        "label": "Val-fitted L2 logistic meta-fusion",
+        "scene_ap": {
+          "ap_a": 33.608,
+          "ap_b": 31.4346,
+          "delta": 2.1734,
+          "ci95": [
+            -0.2356,
+            4.7592
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 22.5136,
+          "ap_b": 20.4352,
+          "delta": 2.0785,
+          "ci95": [
+            -0.4702,
+            4.5797
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "raw_L": {
+        "label": "Unnormalized frame count L_{p,v}",
+        "scene_ap": {
+          "ap_a": 31.1871,
+          "ap_b": 31.4346,
+          "delta": -0.2475,
+          "ci95": [
+            -3.4039,
+            2.7187
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 21.0303,
+          "ap_b": 20.4352,
+          "delta": 0.5951,
+          "ci95": [
+            -2.8504,
+            3.8132
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "tot_norm": {
+        "label": "Total-video normalized (L1+L2)/(T1+T2)",
+        "scene_ap": {
+          "ap_a": 28.9444,
+          "ap_b": 31.4346,
+          "delta": -2.4903,
+          "ci95": [
+            -5.4746,
+            0.7014
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 19.6348,
+          "ap_b": 20.4352,
+          "delta": -0.8004,
+          "ci95": [
+            -3.8753,
+            1.6301
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "sum_cap": {
+        "label": "Capped two-visit sum min(1, r1+r2)",
+        "scene_ap": {
+          "ap_a": 31.1941,
+          "ap_b": 31.4346,
+          "delta": -0.2405,
+          "ci95": [
+            -1.5866,
+            1.1698
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.3745,
+          "ap_b": 20.4352,
+          "delta": -0.0607,
+          "ci95": [
+            -1.2287,
+            1.5759
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "max_visit": {
+        "label": "Max-visit support max(r1, r2)",
+        "scene_ap": {
+          "ap_a": 31.3932,
+          "ap_b": 31.4346,
+          "delta": -0.0414,
+          "ci95": [
+            -0.7307,
+            0.5912
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.2411,
+          "ap_b": 20.4352,
+          "delta": -0.1941,
+          "ci95": [
+            -0.8175,
+            0.8094
+          ],
+          "ci_includes_zero": true
+        }
+      }
+    },
+    "test_varied": {
+      "b0": {
+        "label": "Local SceneDiff (B0)",
+        "scene_ap": {
+          "ap_a": 24.0066,
+          "ap_b": 37.7652,
+          "delta": -13.7587,
+          "ci95": [
+            -18.5,
+            -9.3377
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 19.4745,
+          "ap_b": 30.6296,
+          "delta": -11.1551,
+          "ci95": [
+            -15.783,
+            -7.4316
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "t1": {
+        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "scene_ap": {
+          "ap_a": 37.7652,
+          "ap_b": 37.7652,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 30.6296,
+          "ap_b": 30.6296,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "ds_norm": {
+        "label": "Dempster combination (normalized base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 34.6718,
+          "ap_b": 37.7652,
+          "delta": -3.0934,
+          "ci95": [
+            -5.6157,
+            -1.1031
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 27.8665,
+          "ap_b": 30.6296,
+          "delta": -2.7631,
+          "ci95": [
+            -4.962,
+            -1.2832
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "ds_clip": {
+        "label": "Dempster combination (clipped base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 27.8954,
+          "ap_b": 37.7652,
+          "delta": -9.8698,
+          "ci95": [
+            -12.9641,
+            -6.5871
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 22.7528,
+          "ap_b": 30.6296,
+          "delta": -7.8767,
+          "ci95": [
+            -10.9481,
+            -5.0083
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "log_meta": {
+        "label": "Val-fitted L2 logistic meta-fusion",
+        "scene_ap": {
+          "ap_a": 39.2645,
+          "ap_b": 37.7652,
+          "delta": 1.4992,
+          "ci95": [
+            -1.0006,
+            3.4591
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 31.1485,
+          "ap_b": 30.6296,
+          "delta": 0.5189,
+          "ci95": [
+            -1.9528,
+            2.28
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "raw_L": {
+        "label": "Unnormalized frame count L_{p,v}",
+        "scene_ap": {
+          "ap_a": 38.3018,
+          "ap_b": 37.7652,
+          "delta": 0.5365,
+          "ci95": [
+            -2.1023,
+            2.9444
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 31.8112,
+          "ap_b": 30.6296,
+          "delta": 1.1817,
+          "ci95": [
+            -1.4122,
+            3.5995
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "tot_norm": {
+        "label": "Total-video normalized (L1+L2)/(T1+T2)",
+        "scene_ap": {
+          "ap_a": 38.8452,
+          "ap_b": 37.7652,
+          "delta": 1.0799,
+          "ci95": [
+            -0.8815,
+            2.7459
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 32.5677,
+          "ap_b": 30.6296,
+          "delta": 1.9382,
+          "ci95": [
+            0.0949,
+            3.5175
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "sum_cap": {
+        "label": "Capped two-visit sum min(1, r1+r2)",
+        "scene_ap": {
+          "ap_a": 38.2813,
+          "ap_b": 37.7652,
+          "delta": 0.5161,
+          "ci95": [
+            -0.7816,
+            1.8513
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 31.9898,
+          "ap_b": 30.6296,
+          "delta": 1.3602,
+          "ci95": [
+            0.0172,
+            2.5606
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "max_visit": {
+        "label": "Max-visit support max(r1, r2)",
+        "scene_ap": {
+          "ap_a": 37.9794,
+          "ap_b": 37.7652,
+          "delta": 0.2142,
+          "ci95": [
+            -0.4165,
+            0.5857
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 31.0171,
+          "ap_b": 30.6296,
+          "delta": 0.3875,
+          "ci95": [
+            -0.2716,
+            0.7274
+          ],
+          "ci_includes_zero": true
+        }
+      }
+    },
+    "test_kitchen": {
+      "b0": {
+        "label": "Local SceneDiff (B0)",
+        "scene_ap": {
+          "ap_a": 12.0693,
+          "ap_b": 26.2115,
+          "delta": -14.1423,
+          "ci95": [
+            -18.0265,
+            -10.237
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 8.9765,
+          "ap_b": 20.6064,
+          "delta": -11.6299,
+          "ci95": [
+            -15.0779,
+            -8.13
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "t1": {
+        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "scene_ap": {
+          "ap_a": 26.2115,
+          "ap_b": 26.2115,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.6064,
+          "ap_b": 20.6064,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "ds_norm": {
+        "label": "Dempster combination (normalized base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 26.3593,
+          "ap_b": 26.2115,
+          "delta": 0.1478,
+          "ci95": [
+            -1.7514,
+            1.8699
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.2506,
+          "ap_b": 20.6064,
+          "delta": -0.3557,
+          "ci95": [
+            -2.1497,
+            1.4729
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "ds_clip": {
+        "label": "Dempster combination (clipped base + discounted VLM)",
+        "scene_ap": {
+          "ap_a": 22.7375,
+          "ap_b": 26.2115,
+          "delta": -3.474,
+          "ci95": [
+            -5.905,
+            -0.8391
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 17.3501,
+          "ap_b": 20.6064,
+          "delta": -3.2562,
+          "ci95": [
+            -5.5147,
+            -0.8121
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "log_meta": {
+        "label": "Val-fitted L2 logistic meta-fusion",
+        "scene_ap": {
+          "ap_a": 27.734,
+          "ap_b": 26.2115,
+          "delta": 1.5225,
+          "ci95": [
+            -0.0977,
+            3.0871
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 21.6674,
+          "ap_b": 20.6064,
+          "delta": 1.0611,
+          "ci95": [
+            -0.3334,
+            2.5723
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "raw_L": {
+        "label": "Unnormalized frame count L_{p,v}",
+        "scene_ap": {
+          "ap_a": 22.7462,
+          "ap_b": 26.2115,
+          "delta": -3.4653,
+          "ci95": [
+            -5.4458,
+            -0.7494
+          ],
+          "ci_includes_zero": false
+        },
+        "type_ap": {
+          "ap_a": 16.6681,
+          "ap_b": 20.6064,
+          "delta": -3.9383,
+          "ci95": [
+            -6.0314,
+            -1.2794
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "tot_norm": {
+        "label": "Total-video normalized (L1+L2)/(T1+T2)",
+        "scene_ap": {
+          "ap_a": 23.8737,
+          "ap_b": 26.2115,
+          "delta": -2.3378,
+          "ci95": [
+            -4.2561,
+            0.3765
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 17.6892,
+          "ap_b": 20.6064,
+          "delta": -2.9171,
+          "ci95": [
+            -4.8646,
+            -0.1471
+          ],
+          "ci_includes_zero": false
+        }
+      },
+      "sum_cap": {
+        "label": "Capped two-visit sum min(1, r1+r2)",
+        "scene_ap": {
+          "ap_a": 25.7182,
+          "ap_b": 26.2115,
+          "delta": -0.4933,
+          "ci95": [
+            -1.8365,
+            1.1247
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.0691,
+          "ap_b": 20.6064,
+          "delta": -0.5373,
+          "ci95": [
+            -1.9071,
+            0.907
+          ],
+          "ci_includes_zero": true
+        }
+      },
+      "max_visit": {
+        "label": "Max-visit support max(r1, r2)",
+        "scene_ap": {
+          "ap_a": 26.5244,
+          "ap_b": 26.2115,
+          "delta": 0.3128,
+          "ci95": [
+            -0.237,
+            0.8175
+          ],
+          "ci_includes_zero": true
+        },
+        "type_ap": {
+          "ap_a": 20.7688,
+          "ap_b": 20.6064,
+          "delta": 0.1624,
+          "ci95": [
+            -0.3747,
+            0.668
+          ],
+          "ci_includes_zero": true
+        }
+      }
+    }
+  },
+  "move_track_diagnostics": {
+    "test_varied": {
+      "n_two_visit_matched_tracks": 74,
+      "mean_effective_support_two_visit": 0.4696,
+      "mean_effective_support_one_visit": 0.5024,
+      "median_scene_rank_t1": 2.0,
+      "median_scene_rank_sum_cap": 1.5
+    },
+    "test_kitchen": {
+      "n_two_visit_matched_tracks": 30,
+      "mean_effective_support_two_visit": 0.7398,
+      "mean_effective_support_one_visit": 0.7009,
+      "median_scene_rank_t1": 1.0,
+      "median_scene_rank_sum_cap": 1.0
+    }
+  }
+}

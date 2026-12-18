@@ -1,0 +1,1124 @@
+{
+  "splits": {
+    "test_varied": {
+      "retained_two_visit_parents_count": 37,
+      "arms": {
+        "B0": {
+          "scene_ap": 24.0066,
+          "type_ap": 19.4745,
+          "tracks": 1242,
+          "hits": 211,
+          "gained_vs_t1": 0,
+          "lost_vs_t1": 0,
+          "fp": 1031,
+          "unchanged_preds": 97,
+          "unchanged_nonempty": 8
+        },
+        "T1": {
+          "scene_ap": 37.7652,
+          "type_ap": 30.6296,
+          "tracks": 1242,
+          "hits": 211,
+          "gained_vs_t1": 0,
+          "lost_vs_t1": 0,
+          "fp": 1031,
+          "unchanged_preds": 97,
+          "unchanged_nonempty": 8
+        },
+        "R1_link": {
+          "scene_ap": 15.1696,
+          "type_ap": 10.1026,
+          "tracks": 2731,
+          "hits": 234,
+          "gained_vs_t1": 23,
+          "lost_vs_t1": 0,
+          "fp": 2497,
+          "unchanged_preds": 193,
+          "unchanged_nonempty": 8
+        },
+        "R2_score": {
+          "scene_ap": 38.7299,
+          "type_ap": 29.7799,
+          "tracks": 2731,
+          "hits": 234,
+          "gained_vs_t1": 23,
+          "lost_vs_t1": 0,
+          "fp": 2497,
+          "unchanged_preds": 193,
+          "unchanged_nonempty": 8
+        },
+        "R3_fill": {
+          "scene_ap": 40.1956,
+          "type_ap": 30.7466,
+          "tracks": 2693,
+          "hits": 242,
+          "gained_vs_t1": 31,
+          "lost_vs_t1": 0,
+          "fp": 2451,
+          "unchanged_preds": 193,
+          "unchanged_nonempty": 8
+        },
+        "R4_split": {
+          "scene_ap": 39.6439,
+          "type_ap": 27.1319,
+          "tracks": 2807,
+          "hits": 248,
+          "gained_vs_t1": 42,
+          "lost_vs_t1": 5,
+          "fp": 2559,
+          "unchanged_preds": 200,
+          "unchanged_nonempty": 8
+        },
+        "S_orig_fixed_nocontrast": {
+          "scene_ap": 40.2652,
+          "type_ap": 27.7032,
+          "tracks": 937,
+          "hits": 242,
+          "gained_vs_t1": 38,
+          "lost_vs_t1": 7,
+          "fp": 695,
+          "unchanged_preds": 63,
+          "unchanged_nonempty": 8
+        },
+        "S_fixed_m0_only": {
+          "scene_ap": 40.1382,
+          "type_ap": 27.5916,
+          "tracks": 847,
+          "hits": 241,
+          "gained_vs_t1": 37,
+          "lost_vs_t1": 7,
+          "fp": 606,
+          "unchanged_preds": 57,
+          "unchanged_nonempty": 8
+        },
+        "S_fixed_mp_only": {
+          "scene_ap": 41.1527,
+          "type_ap": 28.4821,
+          "tracks": 937,
+          "hits": 242,
+          "gained_vs_t1": 38,
+          "lost_vs_t1": 7,
+          "fp": 695,
+          "unchanged_preds": 63,
+          "unchanged_nonempty": 8
+        },
+        "S_fixed_both_contrast": {
+          "scene_ap": 41.0184,
+          "type_ap": 28.3672,
+          "tracks": 847,
+          "hits": 241,
+          "gained_vs_t1": 37,
+          "lost_vs_t1": 7,
+          "fp": 606,
+          "unchanged_preds": 57,
+          "unchanged_nonempty": 8
+        },
+        "S_marg_nocontrast": {
+          "scene_ap": 40.2267,
+          "type_ap": 27.584,
+          "tracks": 837,
+          "hits": 239,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 8,
+          "fp": 598,
+          "unchanged_preds": 58,
+          "unchanged_nonempty": 8
+        },
+        "S_marg_m0_only": {
+          "scene_ap": 40.0044,
+          "type_ap": 27.5726,
+          "tracks": 789,
+          "hits": 238,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 9,
+          "fp": 551,
+          "unchanged_preds": 55,
+          "unchanged_nonempty": 8
+        },
+        "S_marg_mp_only": {
+          "scene_ap": 40.9986,
+          "type_ap": 28.2995,
+          "tracks": 837,
+          "hits": 239,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 8,
+          "fp": 598,
+          "unchanged_preds": 58,
+          "unchanged_nonempty": 8
+        },
+        "R5_D_full": {
+          "scene_ap": 40.7882,
+          "type_ap": 28.2852,
+          "tracks": 789,
+          "hits": 238,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 9,
+          "fp": 551,
+          "unchanged_preds": 55,
+          "unchanged_nonempty": 8
+        },
+        "SoftNMS_gauss": {
+          "scene_ap": 40.6789,
+          "type_ap": 28.0118,
+          "tracks": 1432,
+          "hits": 243,
+          "gained_vs_t1": 38,
+          "lost_vs_t1": 6,
+          "fp": 1189,
+          "unchanged_preds": 81,
+          "unchanged_nonempty": 8
+        },
+        "SoftNMS_linear": {
+          "scene_ap": 40.778,
+          "type_ap": 28.0608,
+          "tracks": 1432,
+          "hits": 243,
+          "gained_vs_t1": 38,
+          "lost_vs_t1": 6,
+          "fp": 1189,
+          "unchanged_preds": 81,
+          "unchanged_nonempty": 8
+        },
+        "R4_keep_2v_parent": {
+          "scene_ap": 39.7472,
+          "type_ap": 29.4651,
+          "tracks": 2844,
+          "hits": 253,
+          "gained_vs_t1": 42,
+          "lost_vs_t1": 0,
+          "fp": 2591,
+          "unchanged_preds": 202,
+          "unchanged_nonempty": 8
+        },
+        "R5_D_keep_2v_parent": {
+          "scene_ap": 40.4266,
+          "type_ap": 29.6018,
+          "tracks": 802,
+          "hits": 240,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 7,
+          "fp": 562,
+          "unchanged_preds": 55,
+          "unchanged_nonempty": 8
+        },
+        "R5_D_no_fallback": {
+          "scene_ap": 40.7889,
+          "type_ap": 28.2854,
+          "tracks": 788,
+          "hits": 238,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 9,
+          "fp": 550,
+          "unchanged_preds": 54,
+          "unchanged_nonempty": 7
+        },
+        "R5_D_fixed_edge_lookup": {
+          "scene_ap": 40.962,
+          "type_ap": 28.2751,
+          "tracks": 790,
+          "hits": 239,
+          "gained_vs_t1": 36,
+          "lost_vs_t1": 8,
+          "fp": 551,
+          "unchanged_preds": 55,
+          "unchanged_nonempty": 8
+        }
+      },
+      "paired_comparisons": {
+        "R5_D_full_minus_S_orig_fixed_nocontrast": {
+          "desc": "Full vs R5_orig (combined)",
+          "scene_ap": {
+            "ap_a": 40.7882,
+            "ap_b": 40.2652,
+            "delta": 0.523,
+            "ci95": [
+              -0.9087,
+              1.4509
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2852,
+            "ap_b": 27.7032,
+            "delta": 0.582,
+            "ci95": [
+              -0.6448,
+              1.3225
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_marg_nocontrast_minus_S_orig_fixed_nocontrast": {
+          "desc": "Isolated: Marginal area only (no contrast)",
+          "scene_ap": {
+            "ap_a": 40.2267,
+            "ap_b": 40.2652,
+            "delta": -0.0384,
+            "ci95": [
+              -0.671,
+              0.5272
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 27.584,
+            "ap_b": 27.7032,
+            "delta": -0.1191,
+            "ci95": [
+              -0.5875,
+              0.2868
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_fixed_m0_only_minus_S_orig_fixed_nocontrast": {
+          "desc": "Isolated: m^0 selection contrast only (fixed area)",
+          "scene_ap": {
+            "ap_a": 40.1382,
+            "ap_b": 40.2652,
+            "delta": -0.1269,
+            "ci95": [
+              -0.4785,
+              0.0481
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 27.5916,
+            "ap_b": 27.7032,
+            "delta": -0.1116,
+            "ci95": [
+              -0.4004,
+              0.0255
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_fixed_mp_only_minus_S_orig_fixed_nocontrast": {
+          "desc": "Isolated: m_p post-rescoring only (fixed area)",
+          "scene_ap": {
+            "ap_a": 41.1527,
+            "ap_b": 40.2652,
+            "delta": 0.8875,
+            "ci95": [
+              -0.2865,
+              1.701
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.4821,
+            "ap_b": 27.7032,
+            "delta": 0.7789,
+            "ci95": [
+              -0.3275,
+              1.4383
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_marg_m0_only_minus_S_marg_nocontrast": {
+          "desc": "Isolated: +m^0 on marginal area",
+          "scene_ap": {
+            "ap_a": 40.0044,
+            "ap_b": 40.2267,
+            "delta": -0.2224,
+            "ci95": [
+              -0.7011,
+              0.0183
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 27.5726,
+            "ap_b": 27.584,
+            "delta": -0.0115,
+            "ci95": [
+              -0.0855,
+              0.0409
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_marg_mp_only_minus_S_marg_nocontrast": {
+          "desc": "Isolated: +m_p on marginal area",
+          "scene_ap": {
+            "ap_a": 40.9986,
+            "ap_b": 40.2267,
+            "delta": 0.7719,
+            "ci95": [
+              -0.4099,
+              1.616
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2995,
+            "ap_b": 27.584,
+            "delta": 0.7154,
+            "ci95": [
+              -0.3998,
+              1.392
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_full_minus_S_marg_m0_only": {
+          "desc": "Isolated: +m_p on (marginal area + m^0)",
+          "scene_ap": {
+            "ap_a": 40.7882,
+            "ap_b": 40.0044,
+            "delta": 0.7838,
+            "ci95": [
+              -0.415,
+              1.6213
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2852,
+            "ap_b": 27.5726,
+            "delta": 0.7126,
+            "ci95": [
+              -0.404,
+              1.3818
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_full_minus_S_marg_nocontrast": {
+          "desc": "Both contrasts (m^0 + m_p) holding marginal area fixed",
+          "scene_ap": {
+            "ap_a": 40.7882,
+            "ap_b": 40.2267,
+            "delta": 0.5615,
+            "ci95": [
+              -0.7256,
+              1.4622
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2852,
+            "ap_b": 27.584,
+            "delta": 0.7012,
+            "ci95": [
+              -0.4293,
+              1.3758
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_full_minus_SoftNMS_gauss": {
+          "desc": "Conflict-aware selector vs Gaussian Soft-NMS",
+          "scene_ap": {
+            "ap_a": 40.7882,
+            "ap_b": 40.6789,
+            "delta": 0.1093,
+            "ci95": [
+              -1.6106,
+              1.3248
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2852,
+            "ap_b": 28.0118,
+            "delta": 0.2734,
+            "ci95": [
+              -1.2007,
+              1.2148
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_keep_2v_parent_minus_R5_D_full": {
+          "desc": "Retain 2-visit parent on split vs R5_D",
+          "scene_ap": {
+            "ap_a": 40.4266,
+            "ap_b": 40.7882,
+            "delta": -0.3616,
+            "ci95": [
+              -1.209,
+              0.5106
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 29.6018,
+            "ap_b": 28.2852,
+            "delta": 1.3166,
+            "ci95": [
+              0.3373,
+              2.5359
+            ],
+            "ci_includes_zero": false
+          }
+        },
+        "R5_D_keep_2v_parent_minus_T1": {
+          "desc": "Retain 2-visit parent on split vs T1",
+          "scene_ap": {
+            "ap_a": 40.4266,
+            "ap_b": 37.7652,
+            "delta": 2.6614,
+            "ci95": [
+              -0.6768,
+              6.5715
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 29.6018,
+            "ap_b": 30.6296,
+            "delta": -1.0277,
+            "ci95": [
+              -3.603,
+              1.5112
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_fixed_edge_lookup_minus_R5_D_full": {
+          "desc": "Fixed within_edges lookup vs frozen R5_D",
+          "scene_ap": {
+            "ap_a": 40.962,
+            "ap_b": 40.7882,
+            "delta": 0.1738,
+            "ci95": [
+              -0.0008,
+              0.5766
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2751,
+            "ap_b": 28.2852,
+            "delta": -0.0102,
+            "ci95": [
+              -0.0363,
+              0.0
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_no_fallback_minus_R5_D_full": {
+          "desc": "No mandatory fallback vs R5_D",
+          "scene_ap": {
+            "ap_a": 40.7889,
+            "ap_b": 40.7882,
+            "delta": 0.0007,
+            "ci95": [
+              0.0,
+              0.0031
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 28.2854,
+            "ap_b": 28.2852,
+            "delta": 0.0002,
+            "ci95": [
+              0.0,
+              0.001
+            ],
+            "ci_includes_zero": true
+          }
+        }
+      }
+    },
+    "test_kitchen": {
+      "retained_two_visit_parents_count": 32,
+      "arms": {
+        "B0": {
+          "scene_ap": 12.0693,
+          "type_ap": 8.9765,
+          "tracks": 948,
+          "hits": 118,
+          "gained_vs_t1": 0,
+          "lost_vs_t1": 0,
+          "fp": 830,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "T1": {
+          "scene_ap": 26.2115,
+          "type_ap": 20.6064,
+          "tracks": 948,
+          "hits": 118,
+          "gained_vs_t1": 0,
+          "lost_vs_t1": 0,
+          "fp": 830,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R1_link": {
+          "scene_ap": 11.6983,
+          "type_ap": 8.9881,
+          "tracks": 2102,
+          "hits": 131,
+          "gained_vs_t1": 13,
+          "lost_vs_t1": 0,
+          "fp": 1971,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R2_score": {
+          "scene_ap": 26.9367,
+          "type_ap": 20.6651,
+          "tracks": 2102,
+          "hits": 131,
+          "gained_vs_t1": 13,
+          "lost_vs_t1": 0,
+          "fp": 1971,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R3_fill": {
+          "scene_ap": 27.995,
+          "type_ap": 21.2396,
+          "tracks": 2078,
+          "hits": 135,
+          "gained_vs_t1": 17,
+          "lost_vs_t1": 0,
+          "fp": 1943,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R4_split": {
+          "scene_ap": 31.0981,
+          "type_ap": 22.3093,
+          "tracks": 2194,
+          "hits": 153,
+          "gained_vs_t1": 37,
+          "lost_vs_t1": 2,
+          "fp": 2041,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_orig_fixed_nocontrast": {
+          "scene_ap": 31.2312,
+          "type_ap": 22.383,
+          "tracks": 1088,
+          "hits": 150,
+          "gained_vs_t1": 35,
+          "lost_vs_t1": 3,
+          "fp": 938,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_fixed_m0_only": {
+          "scene_ap": 31.348,
+          "type_ap": 22.4763,
+          "tracks": 1025,
+          "hits": 151,
+          "gained_vs_t1": 35,
+          "lost_vs_t1": 2,
+          "fp": 874,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_fixed_mp_only": {
+          "scene_ap": 31.9649,
+          "type_ap": 22.8522,
+          "tracks": 1088,
+          "hits": 150,
+          "gained_vs_t1": 35,
+          "lost_vs_t1": 3,
+          "fp": 938,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_fixed_both_contrast": {
+          "scene_ap": 32.0834,
+          "type_ap": 22.9485,
+          "tracks": 1025,
+          "hits": 151,
+          "gained_vs_t1": 35,
+          "lost_vs_t1": 2,
+          "fp": 874,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_marg_nocontrast": {
+          "scene_ap": 31.1034,
+          "type_ap": 22.2702,
+          "tracks": 1023,
+          "hits": 149,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 3,
+          "fp": 874,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_marg_m0_only": {
+          "scene_ap": 31.218,
+          "type_ap": 22.3626,
+          "tracks": 964,
+          "hits": 150,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 2,
+          "fp": 814,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "S_marg_mp_only": {
+          "scene_ap": 31.8369,
+          "type_ap": 22.7391,
+          "tracks": 1023,
+          "hits": 149,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 3,
+          "fp": 874,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R5_D_full": {
+          "scene_ap": 31.9481,
+          "type_ap": 22.8305,
+          "tracks": 964,
+          "hits": 150,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 2,
+          "fp": 814,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "SoftNMS_gauss": {
+          "scene_ap": 30.7099,
+          "type_ap": 21.922,
+          "tracks": 1164,
+          "hits": 148,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 4,
+          "fp": 1016,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "SoftNMS_linear": {
+          "scene_ap": 30.5385,
+          "type_ap": 21.7853,
+          "tracks": 1164,
+          "hits": 146,
+          "gained_vs_t1": 33,
+          "lost_vs_t1": 5,
+          "fp": 1018,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R4_keep_2v_parent": {
+          "scene_ap": 30.5782,
+          "type_ap": 23.3357,
+          "tracks": 2226,
+          "hits": 154,
+          "gained_vs_t1": 37,
+          "lost_vs_t1": 1,
+          "fp": 2072,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R5_D_keep_2v_parent": {
+          "scene_ap": 31.8246,
+          "type_ap": 23.2135,
+          "tracks": 971,
+          "hits": 151,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 1,
+          "fp": 820,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R5_D_no_fallback": {
+          "scene_ap": 31.9481,
+          "type_ap": 22.8305,
+          "tracks": 964,
+          "hits": 150,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 2,
+          "fp": 814,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        },
+        "R5_D_fixed_edge_lookup": {
+          "scene_ap": 31.9472,
+          "type_ap": 22.8301,
+          "tracks": 966,
+          "hits": 150,
+          "gained_vs_t1": 34,
+          "lost_vs_t1": 2,
+          "fp": 816,
+          "unchanged_preds": 0,
+          "unchanged_nonempty": 0
+        }
+      },
+      "paired_comparisons": {
+        "R5_D_full_minus_S_orig_fixed_nocontrast": {
+          "desc": "Full vs R5_orig (combined)",
+          "scene_ap": {
+            "ap_a": 31.9481,
+            "ap_b": 31.2312,
+            "delta": 0.7168,
+            "ci95": [
+              -0.185,
+              1.7248
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.8305,
+            "ap_b": 22.383,
+            "delta": 0.4475,
+            "ci95": [
+              -0.4016,
+              1.3068
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_marg_nocontrast_minus_S_orig_fixed_nocontrast": {
+          "desc": "Isolated: Marginal area only (no contrast)",
+          "scene_ap": {
+            "ap_a": 31.1034,
+            "ap_b": 31.2312,
+            "delta": -0.1278,
+            "ci95": [
+              -0.4954,
+              0.0437
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.2702,
+            "ap_b": 22.383,
+            "delta": -0.1128,
+            "ci95": [
+              -0.4202,
+              0.0244
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_fixed_m0_only_minus_S_orig_fixed_nocontrast": {
+          "desc": "Isolated: m^0 selection contrast only (fixed area)",
+          "scene_ap": {
+            "ap_a": 31.348,
+            "ap_b": 31.2312,
+            "delta": 0.1168,
+            "ci95": [
+              0.001,
+              0.3597
+            ],
+            "ci_includes_zero": false
+          },
+          "type_ap": {
+            "ap_a": 22.4763,
+            "ap_b": 22.383,
+            "delta": 0.0933,
+            "ci95": [
+              0.0001,
+              0.2966
+            ],
+            "ci_includes_zero": false
+          }
+        },
+        "S_fixed_mp_only_minus_S_orig_fixed_nocontrast": {
+          "desc": "Isolated: m_p post-rescoring only (fixed area)",
+          "scene_ap": {
+            "ap_a": 31.9649,
+            "ap_b": 31.2312,
+            "delta": 0.7337,
+            "ci95": [
+              -0.0452,
+              1.6717
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.8522,
+            "ap_b": 22.383,
+            "delta": 0.4692,
+            "ci95": [
+              -0.2812,
+              1.2214
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_marg_m0_only_minus_S_marg_nocontrast": {
+          "desc": "Isolated: +m^0 on marginal area",
+          "scene_ap": {
+            "ap_a": 31.218,
+            "ap_b": 31.1034,
+            "delta": 0.1145,
+            "ci95": [
+              -0.0034,
+              0.3591
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.3626,
+            "ap_b": 22.2702,
+            "delta": 0.0924,
+            "ci95": [
+              -0.0021,
+              0.295
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "S_marg_mp_only_minus_S_marg_nocontrast": {
+          "desc": "Isolated: +m_p on marginal area",
+          "scene_ap": {
+            "ap_a": 31.8369,
+            "ap_b": 31.1034,
+            "delta": 0.7334,
+            "ci95": [
+              -0.0452,
+              1.6756
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.7391,
+            "ap_b": 22.2702,
+            "delta": 0.4689,
+            "ci95": [
+              -0.2797,
+              1.2224
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_full_minus_S_marg_m0_only": {
+          "desc": "Isolated: +m_p on (marginal area + m^0)",
+          "scene_ap": {
+            "ap_a": 31.9481,
+            "ap_b": 31.218,
+            "delta": 0.7301,
+            "ci95": [
+              -0.0525,
+              1.6681
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.8305,
+            "ap_b": 22.3626,
+            "delta": 0.4679,
+            "ci95": [
+              -0.2847,
+              1.2253
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_full_minus_S_marg_nocontrast": {
+          "desc": "Both contrasts (m^0 + m_p) holding marginal area fixed",
+          "scene_ap": {
+            "ap_a": 31.9481,
+            "ap_b": 31.1034,
+            "delta": 0.8446,
+            "ci95": [
+              0.0311,
+              1.7978
+            ],
+            "ci_includes_zero": false
+          },
+          "type_ap": {
+            "ap_a": 22.8305,
+            "ap_b": 22.2702,
+            "delta": 0.5603,
+            "ci95": [
+              -0.2207,
+              1.373
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_full_minus_SoftNMS_gauss": {
+          "desc": "Conflict-aware selector vs Gaussian Soft-NMS",
+          "scene_ap": {
+            "ap_a": 31.9481,
+            "ap_b": 30.7099,
+            "delta": 1.2382,
+            "ci95": [
+              0.2644,
+              2.3524
+            ],
+            "ci_includes_zero": false
+          },
+          "type_ap": {
+            "ap_a": 22.8305,
+            "ap_b": 21.922,
+            "delta": 0.9085,
+            "ci95": [
+              -0.0143,
+              1.835
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_keep_2v_parent_minus_R5_D_full": {
+          "desc": "Retain 2-visit parent on split vs R5_D",
+          "scene_ap": {
+            "ap_a": 31.8246,
+            "ap_b": 31.9481,
+            "delta": -0.1235,
+            "ci95": [
+              -0.6436,
+              0.4472
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 23.2135,
+            "ap_b": 22.8305,
+            "delta": 0.383,
+            "ci95": [
+              -0.2565,
+              1.2141
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_keep_2v_parent_minus_T1": {
+          "desc": "Retain 2-visit parent on split vs T1",
+          "scene_ap": {
+            "ap_a": 31.8246,
+            "ap_b": 26.2115,
+            "delta": 5.613,
+            "ci95": [
+              1.8467,
+              9.8979
+            ],
+            "ci_includes_zero": false
+          },
+          "type_ap": {
+            "ap_a": 23.2135,
+            "ap_b": 20.6064,
+            "delta": 2.6072,
+            "ci95": [
+              -0.8767,
+              6.7231
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_fixed_edge_lookup_minus_R5_D_full": {
+          "desc": "Fixed within_edges lookup vs frozen R5_D",
+          "scene_ap": {
+            "ap_a": 31.9472,
+            "ap_b": 31.9481,
+            "delta": -0.0009,
+            "ci95": [
+              -0.003,
+              0.0
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.8301,
+            "ap_b": 22.8305,
+            "delta": -0.0004,
+            "ci95": [
+              -0.0016,
+              0.0
+            ],
+            "ci_includes_zero": true
+          }
+        },
+        "R5_D_no_fallback_minus_R5_D_full": {
+          "desc": "No mandatory fallback vs R5_D",
+          "scene_ap": {
+            "ap_a": 31.9481,
+            "ap_b": 31.9481,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_includes_zero": true
+          },
+          "type_ap": {
+            "ap_a": 22.8305,
+            "ap_b": 22.8305,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_includes_zero": true
+          }
+        }
+      }
+    }
+  },
+  "zero_change_abstention": {
+    "test_varied": [
+      {
+        "tau_scene": 0.0,
+        "scene_ap": 40.7889,
+        "hits": 238,
+        "fp": 550,
+        "unchanged_nonempty": 7,
+        "unchanged_preds": 54
+      },
+      {
+        "tau_scene": 0.05,
+        "scene_ap": 40.7898,
+        "hits": 238,
+        "fp": 543,
+        "unchanged_nonempty": 5,
+        "unchanged_preds": 50
+      },
+      {
+        "tau_scene": 0.08,
+        "scene_ap": 40.7898,
+        "hits": 238,
+        "fp": 543,
+        "unchanged_nonempty": 5,
+        "unchanged_preds": 50
+      },
+      {
+        "tau_scene": 0.1,
+        "scene_ap": 40.5829,
+        "hits": 236,
+        "fp": 507,
+        "unchanged_nonempty": 3,
+        "unchanged_preds": 34
+      },
+      {
+        "tau_scene": 0.12,
+        "scene_ap": 40.1999,
+        "hits": 233,
+        "fp": 482,
+        "unchanged_nonempty": 1,
+        "unchanged_preds": 16
+      },
+      {
+        "tau_scene": 0.15,
+        "scene_ap": 39.531,
+        "hits": 228,
+        "fp": 468,
+        "unchanged_nonempty": 1,
+        "unchanged_preds": 16
+      },
+      {
+        "tau_scene": 0.2,
+        "scene_ap": 37.4777,
+        "hits": 213,
+        "fp": 386,
+        "unchanged_nonempty": 0,
+        "unchanged_preds": 0
+      },
+      {
+        "tau_scene": 0.25,
+        "scene_ap": 34.331,
+        "hits": 194,
+        "fp": 363,
+        "unchanged_nonempty": 0,
+        "unchanged_preds": 0
+      }
+    ]
+  }
+}
