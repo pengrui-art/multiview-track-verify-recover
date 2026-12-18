@@ -1,0 +1,1258 @@
+{
+  "scenes": [
+    {
+      "scene": "bathroom_3_bathroom_4",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bathroom_5_bathroom_6",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "bathroom_7_bathroom_8",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bathroom_9_bathroom_10",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bed_1_bed_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "bedroom_10_bedroom_11",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bedroom_12_bedroom_13",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bedroom_14_bedroom_15",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "bedroom_16_bedroom_17",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bedroom_18_bedroom_19",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bedroom_20_bedroom_21",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "bedroom_22_bedroom_23",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bedroom_24_bedroom_25",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bedroom_26_bedroom_27",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "bedroom_28_bedroom_29",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bedroom_32_bedroom_33",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bedroom_34_bedroom_35",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "bedroom_36_bedroom_37",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bedroom_6_bedroom_7",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "bedroom_8_bedroom_9",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "billiards_room_1_billiards_room_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "billiards_room_3_billiards_room_4",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "billiards_room_5_billiards_room_6",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "building_entry_1_building_entry_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "bus_1_bus_2",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "cabinet_1_cabinet_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "cabinet_3_cabinet_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "cabinet_5_cabinet_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "closet_1_closet_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "coffee_table_1_coffee_table_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "computer_lab_1_computer_lab_2",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "dinning_hall_1_dinning_hall_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "dinning_hall_3_dinning_hall_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "dinning_hall_5_dinning_hall_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "game_room_1_game_room_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "game_room_3_game_room_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "gas_station_1_gas_station_2",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "gym_1_gym_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "gym_3_gym_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "gym_5_gym_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "gym_7_gym_8",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "hallway_3_hallway_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "kitchen_10_kitchen_11",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "kitchen_12_kitchen_13",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "kitchen_14_kitchen_15",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "kitchen_16_kitchen_17",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "kitchen_18_kitchen_19",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "kitchen_1_kitchen_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "kitchen_1_kitchen_3",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "kitchen_20_kitchen_21",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "kitchen_22_kitchen_23",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "kitchen_24_kitchen_25",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "kitchen_26_kitchen_27",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "kitchen_28_kitchen_29",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "kitchen_2_kitchen_3",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "kitchen_2_kitchen_4",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "kitchen_30_kitchen_31",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "kitchen_3_kitchen_4",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "kitchen_3_kitchen_5",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "kitchen_4_kitchen_5",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "laundry_room_1_laundry_room_2",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "laundry_room_5_laundry_room_6",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "laundry_room_7_laundry_room_8",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "living_room_11_living_room_12",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "living_room_13_living_room_14",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "living_room_19_living_room_20",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "living_room_21_living_room_22",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "living_room_23_living_room_24",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "living_room_25_living_room_26",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "living_room_27_living_room_28",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "living_room_31_living_room_32",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "living_room_33_living_room_34",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "living_room_37_living_room_38",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "living_room_39_living_room_40",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "living_room_3_living_room_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "living_room_43_living_room_44",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "living_room_45_living_room_46",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "living_room_49_living_room_50",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "living_room_5_living_room_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "living_room_9_living_room_10",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "livingroom_1_livingroom_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "lounge_11_lounge_12",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "lounge_13_lounge_14",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "lounge_15_lounge_16",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "lounge_5_lounge_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "lounge_9_lounge_10",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "mailroom_3_mailroom_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "office_11_office_12",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "office_15_office_16",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "office_17_office_18",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "office_19_office_20",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "office_1_office_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "office_21_office_22",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "office_3_office_4",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "office_5_office_6",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "office_7_office_8",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "office_9_office_10",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "outdoor_stair_1_outdoor_stair_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "parking_lot_1_parking_lot_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "parking_lot_3_parking_lot_4",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "post_office_1_post_office_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "post_office_3_post_office_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "post_office_5_post_office_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "poster_1_poster_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "recreation_room_1_recreation_room_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "restaurant_1_restaurant_2",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "restaurant_3_restaurant_4",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "restaurant_5_restaurant_6",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "restaurant_7_restaurant_8",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "room_entrance_1_room_entrance_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "room_entrance_5_room_entrance_6",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "room_entrance_7_room_entrance_8",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_15_store_16",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_17_store_18",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_19_store_20",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_1_store_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_21_store_22",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_23_store_24",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_25_store_26",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_27_store_28",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_29_store_30",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_31_store_32",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_35_store_36",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_37_store_38",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_39_store_40",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_3_store_4",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_41_store_42",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_45_store_46",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_47_store_48",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_49_store_50",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_51_store_52",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_53_store_54",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_55_store_56",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_57_store_58",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_59_store_60",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_5_store_6",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "store_61_store_62",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "store_63_store_64",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "store_9_store_10",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "street_1_street_2",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "street_5_street_6",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "study_1_study_2",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "study_3_study_4",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "study_5_study_6",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "table_13_table_14",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "table_15_table_16",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "table_19_table_20",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "table_21_table_22",
+      "split": "varied",
+      "lane": 0
+    },
+    {
+      "scene": "table_23_table_24",
+      "split": "varied",
+      "lane": 1
+    },
+    {
+      "scene": "workspace_1_workspace_2",
+      "split": "varied",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240202-110250_0005_P01-20240202-161354_0017",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240202-161354_0014_P01-20240202-161354_0017",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240202-161354_0014_P01-20240202-161948_0013",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240203-150506_0046_P01-20240203-150506_0047",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240203-150506_0050_P01-20240203-150506_0052",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240203-150506_0065_P01-20240203-150506_0068",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240203-150506_0069_P01-20240203-152323_0000",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240203-152323_0002_P01-20240203-152956_0000",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240203-161757_0012_P01-20240203-161757_0014",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240203-184214_0000_P01-20240203-184214_0001",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240203-184214_0020_P01-20240203-184214_0027",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240203-184214_0030_P01-20240203-184214_0032",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240203-184214_0032_P01-20240203-184214_0038",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240203-184214_0038_P01-20240203-184214_0043",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240203-184214_0069_P01-20240203-184214_0070",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-095114_0000_P01-20240204-095114_0001",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-095114_0001_P01-20240204-095114_0011",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-095114_0014_P01-20240204-095114_0015",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-095114_0016_P01-20240204-120411_0000",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-120411_0001_P01-20240204-120411_0007",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-120411_0017_P01-20240204-120411_0018",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-120411_0020_P01-20240204-120411_0022",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-120411_0024_P01-20240204-121042_0003",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-121042_0003_P01-20240204-121042_0004",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-121042_0004_P01-20240204-121042_0007",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-121042_0025_P01-20240204-121042_0028",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-121042_0028_P01-20240204-121042_0029",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-121042_0031_P01-20240204-121042_0032",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-121042_0049_P01-20240204-121042_0052",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-121042_0056_P01-20240204-121042_0058",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-121042_0058_P01-20240204-121042_0060",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-121042_0073_P01-20240204-130448_0002",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-130448_0004_P01-20240204-130448_0002",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-130448_0007_P01-20240204-142301_0000",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-142301_0001_P01-20240204-142301_0003",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-142301_0003_P01-20240204-142301_0009",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-142301_0010_P01-20240204-142301_0014",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P01-20240204-142301_0014_P01-20240204-142301_0027",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P01-20240204-142301_0017_P01-20240204-142301_0020",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P01-20240204-142301_0029_P01-20240204-142301_0028",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240209-184316_0009_P02-20240209-184316_0011",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240210-113925_0000_P02-20240210-113925_0002",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240210-195833_0000_P02-20240210-195833_0004",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-104948_0009_P02-20240211-104948_0023",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-104948_0012_P02-20240211-104948_0018",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-111219_0000_P02-20240211-111219_0003",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-111822_0005_P02-20240211-111822_0007",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-111822_0010_P02-20240211-111822_0015",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-111822_0020_P02-20240211-111822_0024",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-111822_0027_P02-20240211-111822_0029",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-111822_0031_P02-20240211-111822_0034",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-111822_0035_P02-20240211-111822_0036",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-111822_0040_P02-20240211-111822_0043",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-111822_0044_P02-20240211-111822_0045",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-111822_0048_P02-20240211-111822_0049",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-111822_0060_P02-20240211-111822_0064",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-115653_0004_P02-20240211-115653_0005",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-120927_0002_P02-20240211-120927_0004",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-120927_0006_P02-20240211-120927_0007",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-120927_0014_P02-20240211-120927_0027",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-141313_0016_P02-20240211-141313_0018",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-141313_0022_P02-20240211-141313_0028",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-141313_0028_P02-20240211-141313_0032",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-175138_0002_P02-20240211-175138_0006",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-175138_0024_P02-20240211-175138_0025",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-175138_0026_P02-20240211-175138_0028",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-175138_0031_P02-20240211-175138_0035",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P02-20240211-175138_0036_P02-20240211-175138_0037",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P02-20240211-182630_0002_P02-20240211-182630_0011",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P02-20240211-182630_0011_P02-20240211-182630_0016",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240413-142619_0011_P04-20240413-142619_0012",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240413-142619_0013_P04-20240413-142619_0015",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240413-142619_0015_P04-20240413-142619_0018",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240413-142619_0024_P04-20240413-142619_0025",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240413-145245_0001_P04-20240413-145245_0002",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240413-145245_0004_P04-20240413-145245_0005",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240413-145245_0006_P04-20240413-145245_0007",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240413-145245_0010_P04-20240413-145245_0012",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240413-151722_0013_P04-20240413-151722_0014",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240413-151722_0016_P04-20240413-151722_0018",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240413-151722_0028_P04-20240413-151722_0033",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240413-151722_0035_P04-20240413-151722_0037",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240413-151722_0039_P04-20240413-151722_0040",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240414-064514_0002_P04-20240414-064514_0007",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240414-064514_0007_P04-20240414-064514_0012",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240414-064514_0012_P04-20240414-064514_0014",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240414-064514_0020_P04-20240414-064514_0021",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240414-065311_0001_P04-20240414-065311_0003",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240414-065311_0003_P04-20240414-065311_0005",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240414-065311_0005_P04-20240414-065311_0012",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240414-065311_0014_P04-20240414-065311_0015",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240414-065311_0016_P04-20240414-065311_0019",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240414-065311_0020_P04-20240414-065311_0022",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240414-072251_0007_P04-20240414-072251_0009",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240414-072251_0009_P04-20240414-072251_0013",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240414-162242_0000_P04-20240414-162242_0002",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240414-162242_0000_P04-20240414-162242_0008",
+      "split": "kitchen",
+      "lane": 0
+    },
+    {
+      "scene": "P04-20240414-162750_0005_P04-20240414-162750_0007",
+      "split": "kitchen",
+      "lane": 1
+    },
+    {
+      "scene": "P04-20240414-162750_0007_P04-20240414-162750_0018",
+      "split": "kitchen",
+      "lane": 2
+    },
+    {
+      "scene": "P04-20240414-162750_0018_P04-20240414-162750_0020",
+      "split": "kitchen",
+      "lane": 0
+    }
+  ],
+  "warmup": "bed_3_bed_4",
+  "vlm_bs": 8,
+  "cpu_threads": 4,
+  "seed": 42
+}

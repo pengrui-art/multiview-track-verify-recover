@@ -1,0 +1,228 @@
+{
+  "val_varied": {
+    "n_scenes": 50,
+    "n_gt": 161,
+    "n_unchanged": 2,
+    "stages": {
+      "T1": {
+        "hits": 105,
+        "gained": null,
+        "lost": null,
+        "newly_covered_moves_vs_verification": 0,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 2,
+        "predictions_on_unchanged_scenes": 3,
+        "moved_hit_by_one_sided_track": 13,
+        "new_moved_hit_by_one_sided_track": 0
+      },
+      "R1": {
+        "hits": 114,
+        "gained": 9,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 3,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 2,
+        "predictions_on_unchanged_scenes": 27,
+        "moved_hit_by_one_sided_track": 16,
+        "new_moved_hit_by_one_sided_track": 3
+      },
+      "R2": {
+        "hits": 114,
+        "gained": 0,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 3,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 2,
+        "predictions_on_unchanged_scenes": 27,
+        "moved_hit_by_one_sided_track": 16,
+        "new_moved_hit_by_one_sided_track": 3
+      },
+      "R3": {
+        "hits": 119,
+        "gained": 7,
+        "lost": 2,
+        "newly_covered_moves_vs_verification": 5,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 2,
+        "predictions_on_unchanged_scenes": 27,
+        "moved_hit_by_one_sided_track": 18,
+        "new_moved_hit_by_one_sided_track": 5
+      },
+      "R4": {
+        "hits": 120,
+        "gained": 4,
+        "lost": 3,
+        "newly_covered_moves_vs_verification": 6,
+        "lost_moves_vs_verification": 2,
+        "unchanged_scenes_with_predictions": 2,
+        "predictions_on_unchanged_scenes": 28,
+        "moved_hit_by_one_sided_track": 19,
+        "new_moved_hit_by_one_sided_track": 6
+      },
+      "R5_D": {
+        "hits": 116,
+        "gained": 0,
+        "lost": 4,
+        "newly_covered_moves_vs_verification": 4,
+        "lost_moves_vs_verification": 3,
+        "unchanged_scenes_with_predictions": 2,
+        "predictions_on_unchanged_scenes": 3,
+        "moved_hit_by_one_sided_track": 17,
+        "new_moved_hit_by_one_sided_track": 4
+      }
+    }
+  },
+  "val_kitchen": {
+    "n_scenes": 55,
+    "n_gt": 160,
+    "n_unchanged": 0,
+    "stages": {
+      "T1": {
+        "hits": 64,
+        "gained": null,
+        "lost": null,
+        "newly_covered_moves_vs_verification": 0,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 11,
+        "new_moved_hit_by_one_sided_track": 0
+      },
+      "R1": {
+        "hits": 72,
+        "gained": 8,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 7,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 18,
+        "new_moved_hit_by_one_sided_track": 7
+      },
+      "R2": {
+        "hits": 72,
+        "gained": 0,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 7,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 18,
+        "new_moved_hit_by_one_sided_track": 7
+      },
+      "R3": {
+        "hits": 77,
+        "gained": 6,
+        "lost": 1,
+        "newly_covered_moves_vs_verification": 9,
+        "lost_moves_vs_verification": 1,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 20,
+        "new_moved_hit_by_one_sided_track": 9
+      },
+      "R4": {
+        "hits": 84,
+        "gained": 7,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 13,
+        "lost_moves_vs_verification": 1,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 25,
+        "new_moved_hit_by_one_sided_track": 13
+      },
+      "R5_D": {
+        "hits": 82,
+        "gained": 0,
+        "lost": 2,
+        "newly_covered_moves_vs_verification": 11,
+        "lost_moves_vs_verification": 1,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 23,
+        "new_moved_hit_by_one_sided_track": 11
+      }
+    }
+  },
+  "test_varied": {
+    "n_scenes": 150,
+    "n_gt": 369,
+    "n_unchanged": 8,
+    "stages": {
+      "B0": {
+        "hits": 211,
+        "gained": null,
+        "lost": null,
+        "newly_covered_moves_vs_verification": 0,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 8,
+        "predictions_on_unchanged_scenes": 97,
+        "moved_hit_by_one_sided_track": 21,
+        "new_moved_hit_by_one_sided_track": 0
+      },
+      "T1": {
+        "hits": 211,
+        "gained": 0,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 0,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 8,
+        "predictions_on_unchanged_scenes": 97,
+        "moved_hit_by_one_sided_track": 21,
+        "new_moved_hit_by_one_sided_track": 0
+      },
+      "R5_D": {
+        "hits": 238,
+        "gained": 36,
+        "lost": 9,
+        "newly_covered_moves_vs_verification": 18,
+        "lost_moves_vs_verification": 9,
+        "unchanged_scenes_with_predictions": 8,
+        "predictions_on_unchanged_scenes": 55,
+        "moved_hit_by_one_sided_track": 44,
+        "new_moved_hit_by_one_sided_track": 15
+      }
+    }
+  },
+  "test_kitchen": {
+    "n_scenes": 100,
+    "n_gt": 327,
+    "n_unchanged": 0,
+    "stages": {
+      "B0": {
+        "hits": 118,
+        "gained": null,
+        "lost": null,
+        "newly_covered_moves_vs_verification": 0,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 12,
+        "new_moved_hit_by_one_sided_track": 0
+      },
+      "T1": {
+        "hits": 118,
+        "gained": 0,
+        "lost": 0,
+        "newly_covered_moves_vs_verification": 0,
+        "lost_moves_vs_verification": 0,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 12,
+        "new_moved_hit_by_one_sided_track": 0
+      },
+      "R5_D": {
+        "hits": 150,
+        "gained": 34,
+        "lost": 2,
+        "newly_covered_moves_vs_verification": 11,
+        "lost_moves_vs_verification": 1,
+        "unchanged_scenes_with_predictions": 0,
+        "predictions_on_unchanged_scenes": 0,
+        "moved_hit_by_one_sided_track": 27,
+        "new_moved_hit_by_one_sided_track": 11
+      }
+    }
+  }
+}

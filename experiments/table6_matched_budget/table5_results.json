@@ -1,0 +1,2295 @@
+{
+  "protocol_sha256": "ae0028e4772f3014e07546797b1550b3b7f62f399c10bed952001cffa63d74d0",
+  "scores_sha256": "42d6ab7a69c88c606b63712990094a37ef35163dbbeb99f8d3092564669f476a",
+  "seed": 2026,
+  "n_boot": 2000,
+  "valid_pair_scales": {
+    "base": 0.14612409636917903,
+    "depth": 0.654125536135714,
+    "depth_local": 1.6550749405954495,
+    "full": 1.0,
+    "local": 0.357299279993645,
+    "site": 0.4489951791566448
+  },
+  "notes": "Validation only. Paired differences in points, then 95% limits. All arms replay the same cached pairs. Missing pairs keep the full score. raw_ means no rescaling. No new VLM inference.",
+  "matched_links_with_changed_selection": [
+    {
+      "scene": "P09-20240621-093545_0120_P09-20240621-093545_0127",
+      "group": "kitchen",
+      "track": 8,
+      "gt": "3",
+      "iou": 0.5727354927929366,
+      "observations": 3,
+      "free": [
+        0.5669,
+        0.5391,
+        0.5125
+      ],
+      "replacement": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base": {
+        "score": 0.027445180131964564,
+        "selected": false
+      },
+      "depth": {
+        "score": 0.0737817921579078,
+        "selected": false
+      },
+      "site": {
+        "score": 0.0506418974757565,
+        "selected": false
+      },
+      "local": {
+        "score": 0.05120803344575467,
+        "selected": false
+      },
+      "depth_local": {
+        "score": 0.1434033427420345,
+        "selected": true
+      },
+      "full": {
+        "score": 0.08664005595396908,
+        "selected": false
+      }
+    },
+    {
+      "scene": "lounge_3_lounge_4",
+      "group": "sdv40",
+      "track": 6,
+      "gt": "0",
+      "iou": 0.8652153774895786,
+      "observations": 3,
+      "free": [
+        0.1271,
+        0.0537,
+        0.1079
+      ],
+      "replacement": [
+        0.1893,
+        0.1836,
+        0.0933
+      ],
+      "base": {
+        "score": 0.011744015624589496,
+        "selected": false
+      },
+      "depth": {
+        "score": 0.01532085758470654,
+        "selected": true
+      },
+      "site": {
+        "score": 0.014701988005237946,
+        "selected": false
+      },
+      "local": {
+        "score": 0.02793116294863565,
+        "selected": true
+      },
+      "depth_local": {
+        "score": 0.03771450747909225,
+        "selected": true
+      },
+      "full": {
+        "score": 0.031846920761147014,
+        "selected": true
+      }
+    },
+    {
+      "scene": "mailroom_1_mailroom_2",
+      "group": "sdv40",
+      "track": 3,
+      "gt": "1",
+      "iou": 0.7023223586753954,
+      "observations": 4,
+      "free": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replacement": [
+        0.9923,
+        0.3232,
+        0.3513,
+        0.1639
+      ],
+      "base": {
+        "score": 0.027052014851136213,
+        "selected": false
+      },
+      "depth": {
+        "score": 0.029768911495741127,
+        "selected": false
+      },
+      "site": {
+        "score": 0.049048385965440706,
+        "selected": false
+      },
+      "local": {
+        "score": 0.0482699497970963,
+        "selected": false
+      },
+      "depth_local": {
+        "score": 0.05498985443914394,
+        "selected": false
+      },
+      "full": {
+        "score": 0.08400368182057058,
+        "selected": true
+      }
+    }
+  ],
+  "groups": {
+    "varied": {
+      "n_scenes": 50,
+      "n_gt": 161,
+      "budget": {
+        "linked": 534,
+        "observations": 2644,
+        "pairs": 2639,
+        "survivors": 522,
+        "active_pairs": 2573
+      },
+      "methods": {
+        "base": {
+          "linked": {
+            "ap": 57.82641163467195,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 59.90154929595746,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.32113240716008,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 15,
+            "lost": 6,
+            "candidates": 267
+          }
+        },
+        "depth": {
+          "linked": {
+            "ap": 57.90976617563332,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 59.97704021242911,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.60658529239461,
+            "recall": 71.42857142857143,
+            "tp": 115,
+            "new": 16,
+            "lost": 6,
+            "candidates": 269
+          }
+        },
+        "depth_local": {
+          "linked": {
+            "ap": 58.50618343125695,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 60.4853407691311,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.912871495938326,
+            "recall": 71.42857142857143,
+            "tp": 115,
+            "new": 16,
+            "lost": 6,
+            "candidates": 276
+          }
+        },
+        "full": {
+          "linked": {
+            "ap": 59.237972859357214,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 61.094509138050825,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 60.74276268674007,
+            "recall": 72.04968944099379,
+            "tp": 116,
+            "new": 17,
+            "lost": 6,
+            "candidates": 279
+          }
+        },
+        "local": {
+          "linked": {
+            "ap": 58.49721571696168,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 60.46924245968197,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.96162012151278,
+            "recall": 71.42857142857143,
+            "tp": 115,
+            "new": 16,
+            "lost": 6,
+            "candidates": 275
+          }
+        },
+        "raw_base": {
+          "linked": {
+            "ap": 49.49979022057448,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 50.08019513144413,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 56.36029611835397,
+            "recall": 72.04968944099379,
+            "tp": 116,
+            "new": 17,
+            "lost": 6,
+            "candidates": 336
+          }
+        },
+        "raw_depth": {
+          "linked": {
+            "ap": 58.10042951920864,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 60.059566448856216,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.74156060519727,
+            "recall": 71.42857142857143,
+            "tp": 115,
+            "new": 16,
+            "lost": 6,
+            "candidates": 280
+          }
+        },
+        "raw_depth_local": {
+          "linked": {
+            "ap": 58.32253078285571,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 60.366400091345106,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.77377210455932,
+            "recall": 71.42857142857143,
+            "tp": 115,
+            "new": 16,
+            "lost": 6,
+            "candidates": 267
+          }
+        },
+        "raw_local": {
+          "linked": {
+            "ap": 56.67801298682073,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 58.16021322688235,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 58.78674347252899,
+            "recall": 71.42857142857143,
+            "tp": 115,
+            "new": 16,
+            "lost": 6,
+            "candidates": 304
+          }
+        },
+        "raw_site": {
+          "linked": {
+            "ap": 58.467326553130285,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 60.06344211752375,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 60.39272918457282,
+            "recall": 72.04968944099379,
+            "tp": 116,
+            "new": 17,
+            "lost": 6,
+            "candidates": 291
+          }
+        },
+        "site": {
+          "linked": {
+            "ap": 58.772008964649146,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 9,
+            "lost": 0,
+            "candidates": 966
+          },
+          "pre": {
+            "ap": 60.74341296304242,
+            "recall": 74.53416149068323,
+            "tp": 120,
+            "new": 19,
+            "lost": 4,
+            "candidates": 978
+          },
+          "final": {
+            "ap": 59.80865668735581,
+            "recall": 70.80745341614907,
+            "tp": 114,
+            "new": 15,
+            "lost": 6,
+            "candidates": 272
+          }
+        }
+      },
+      "paired_final": {
+        "full - base": {
+          "ap": [
+            1.4216302795799933,
+            0.06287398042877969,
+            3.207458409430887
+          ],
+          "recall": [
+            1.2422360248447148,
+            0.0,
+            3.356081743458263
+          ]
+        },
+        "full - depth": {
+          "ap": [
+            1.1361773943454594,
+            -0.028283309464993592,
+            2.6991754686627267
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1126760563380316
+          ]
+        },
+        "full - depth_local": {
+          "ap": [
+            0.8298911908017459,
+            -0.02777788404509973,
+            2.070468764808973
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1126760563380316
+          ]
+        },
+        "full - local": {
+          "ap": [
+            0.7811425652272916,
+            -0.08945285955979135,
+            2.0818552607242644
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1126760563380316
+          ]
+        },
+        "full - raw_base": {
+          "ap": [
+            4.3824665683861,
+            2.5881877764383447,
+            6.674866444257303
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_depth": {
+          "ap": [
+            1.0012020815428002,
+            0.010409025991404343,
+            2.4082708313425667
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1126760563380316
+          ]
+        },
+        "full - raw_depth_local": {
+          "ap": [
+            0.9689905821807514,
+            -0.0493977003912871,
+            2.4638251775702664
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1126760563380316
+          ]
+        },
+        "full - raw_local": {
+          "ap": [
+            1.9560192142110822,
+            0.736254200054242,
+            3.2656260513354165
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1126760563380316
+          ]
+        },
+        "full - raw_site": {
+          "ap": [
+            0.3500335021672498,
+            -0.010051118653781188,
+            0.8339285696710454
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - site": {
+          "ap": [
+            0.9341059993842649,
+            -0.13271801959696622,
+            2.288514555963324
+          ],
+          "recall": [
+            1.2422360248447148,
+            0.0,
+            3.356081743458263
+          ]
+        },
+        "depth_local - local": {
+          "ap": [
+            -0.04874862557445425,
+            -0.3411679826173339,
+            0.1935777690291992
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "depth_local - depth": {
+          "ap": [
+            0.3062862035437135,
+            -0.23829700552430086,
+            0.8432144891219558
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "site - depth": {
+          "ap": [
+            0.20207139496119453,
+            -0.5568082456473394,
+            0.8270692793549462
+          ],
+          "recall": [
+            -0.6211180124223574,
+            -2.1582733812949613,
+            0.0
+          ]
+        },
+        "local - base": {
+          "ap": [
+            0.6404877143527017,
+            -0.0138396726203096,
+            1.4895008002608463
+          ],
+          "recall": [
+            0.6211180124223574,
+            0.0,
+            2.1582733812949613
+          ]
+        }
+      },
+      "full_vs_control": {
+        "base": {
+          "added_tracks": 16,
+          "removed_tracks": 4,
+          "added_hits": 2,
+          "lost_hits": 0
+        },
+        "depth": {
+          "added_tracks": 14,
+          "removed_tracks": 4,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "depth_local": {
+          "added_tracks": 8,
+          "removed_tracks": 5,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "full": {
+          "added_tracks": 0,
+          "removed_tracks": 0,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "local": {
+          "added_tracks": 9,
+          "removed_tracks": 5,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_base": {
+          "added_tracks": 23,
+          "removed_tracks": 80,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_depth": {
+          "added_tracks": 6,
+          "removed_tracks": 7,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_depth_local": {
+          "added_tracks": 14,
+          "removed_tracks": 2,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_local": {
+          "added_tracks": 5,
+          "removed_tracks": 30,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_site": {
+          "added_tracks": 4,
+          "removed_tracks": 16,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "site": {
+          "added_tracks": 10,
+          "removed_tracks": 3,
+          "added_hits": 2,
+          "lost_hits": 0
+        }
+      }
+    },
+    "kitchen": {
+      "n_scenes": 55,
+      "n_gt": 160,
+      "budget": {
+        "linked": 652,
+        "observations": 3386,
+        "pairs": 3376,
+        "survivors": 635,
+        "active_pairs": 3226
+      },
+      "methods": {
+        "base": {
+          "linked": {
+            "ap": 32.18820471382015,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 35.87853050739153,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.06602710721292,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 519
+          }
+        },
+        "depth": {
+          "linked": {
+            "ap": 32.442701191436214,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.095543380881196,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.12104824099256,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 522
+          }
+        },
+        "depth_local": {
+          "linked": {
+            "ap": 32.80589615202176,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.275553606332025,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.8143388936292,
+            "recall": 51.875,
+            "tp": 83,
+            "new": 20,
+            "lost": 1,
+            "candidates": 524
+          }
+        },
+        "full": {
+          "linked": {
+            "ap": 33.08001891654966,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.39149923036969,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.75996515315382,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 524
+          }
+        },
+        "local": {
+          "linked": {
+            "ap": 32.78862595299341,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.47144395227693,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.614425196096974,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 524
+          }
+        },
+        "raw_base": {
+          "linked": {
+            "ap": 23.47652564959052,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 24.182825190284085,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 30.801873635673626,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 20,
+            "lost": 2,
+            "candidates": 614
+          }
+        },
+        "raw_depth": {
+          "linked": {
+            "ap": 32.54309129064191,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.04174823019084,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.43292942343278,
+            "recall": 51.875,
+            "tp": 83,
+            "new": 20,
+            "lost": 1,
+            "candidates": 527
+          }
+        },
+        "raw_depth_local": {
+          "linked": {
+            "ap": 32.66108704954132,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.340239916781734,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.377443743199784,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 513
+          }
+        },
+        "raw_local": {
+          "linked": {
+            "ap": 31.516949223633066,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 33.702387034174755,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 36.316945678037015,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 571
+          }
+        },
+        "raw_site": {
+          "linked": {
+            "ap": 30.82940930886603,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 33.26623671939709,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 36.427090541432676,
+            "recall": 51.875,
+            "tp": 83,
+            "new": 20,
+            "lost": 1,
+            "candidates": 535
+          }
+        },
+        "site": {
+          "linked": {
+            "ap": 32.69727126590695,
+            "recall": 45.0,
+            "tp": 72,
+            "new": 8,
+            "lost": 0,
+            "candidates": 1159
+          },
+          "pre": {
+            "ap": 36.30592136100119,
+            "recall": 52.5,
+            "tp": 84,
+            "new": 21,
+            "lost": 1,
+            "candidates": 1205
+          },
+          "final": {
+            "ap": 37.55795403095903,
+            "recall": 51.25,
+            "tp": 82,
+            "new": 19,
+            "lost": 1,
+            "candidates": 518
+          }
+        }
+      },
+      "paired_final": {
+        "full - base": {
+          "ap": [
+            0.6939380459409037,
+            -0.3419269436912611,
+            1.8972547046561976
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - depth": {
+          "ap": [
+            0.6389169121612639,
+            -0.3019594170035317,
+            1.718507523208169
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - depth_local": {
+          "ap": [
+            -0.05437374047537702,
+            -1.0013606963865131,
+            0.7503836311017702
+          ],
+          "recall": [
+            -0.625,
+            -1.9902985074626864,
+            0.0
+          ]
+        },
+        "full - local": {
+          "ap": [
+            0.1455399570568474,
+            -0.5347196544717503,
+            0.8698434959877859
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_base": {
+          "ap": [
+            6.958091517480195,
+            4.320033989028535,
+            10.496461572554306
+          ],
+          "recall": [
+            0.0,
+            -2.5316455696202524,
+            2.4539877300613497
+          ]
+        },
+        "full - raw_depth": {
+          "ap": [
+            0.32703572972103956,
+            -0.6364763043416748,
+            1.3094490585812415
+          ],
+          "recall": [
+            -0.625,
+            -1.9902985074626864,
+            0.0
+          ]
+        },
+        "full - raw_depth_local": {
+          "ap": [
+            0.3825214099540375,
+            -0.4038776897659785,
+            1.2676723599552164
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_local": {
+          "ap": [
+            1.443019475116806,
+            0.3033500948672831,
+            2.8886022145904358
+          ],
+          "recall": [
+            0.0,
+            -1.7649669335189704,
+            1.8633540372670794
+          ]
+        },
+        "full - raw_site": {
+          "ap": [
+            1.3328746117211452,
+            0.48040065929792347,
+            2.428593225467078
+          ],
+          "recall": [
+            -0.625,
+            -1.9902985074626864,
+            0.0
+          ]
+        },
+        "full - site": {
+          "ap": [
+            0.20201112219479,
+            -0.46609440821763676,
+            0.9736557319023507
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "depth_local - local": {
+          "ap": [
+            0.19991369753222443,
+            -0.4137467256907277,
+            1.0471455918072154
+          ],
+          "recall": [
+            0.625,
+            0.0,
+            1.990298507462685
+          ]
+        },
+        "depth_local - depth": {
+          "ap": [
+            0.6932906526366409,
+            -0.05302113060901145,
+            1.5717412875815497
+          ],
+          "recall": [
+            0.625,
+            0.0,
+            1.990298507462685
+          ]
+        },
+        "site - depth": {
+          "ap": [
+            0.4369057899664739,
+            0.04826164735421177,
+            0.9139294577813099
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local - base": {
+          "ap": [
+            0.5483980888840563,
+            0.07689265160836936,
+            1.1416802181759107
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full_vs_control": {
+        "base": {
+          "added_tracks": 30,
+          "removed_tracks": 25,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "depth": {
+          "added_tracks": 32,
+          "removed_tracks": 30,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "depth_local": {
+          "added_tracks": 24,
+          "removed_tracks": 24,
+          "added_hits": 0,
+          "lost_hits": 1
+        },
+        "full": {
+          "added_tracks": 0,
+          "removed_tracks": 0,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "local": {
+          "added_tracks": 26,
+          "removed_tracks": 26,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_base": {
+          "added_tracks": 149,
+          "removed_tracks": 239,
+          "added_hits": 2,
+          "lost_hits": 2
+        },
+        "raw_depth": {
+          "added_tracks": 32,
+          "removed_tracks": 35,
+          "added_hits": 0,
+          "lost_hits": 1
+        },
+        "raw_depth_local": {
+          "added_tracks": 38,
+          "removed_tracks": 27,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_local": {
+          "added_tracks": 48,
+          "removed_tracks": 95,
+          "added_hits": 1,
+          "lost_hits": 1
+        },
+        "raw_site": {
+          "added_tracks": 36,
+          "removed_tracks": 47,
+          "added_hits": 0,
+          "lost_hits": 1
+        },
+        "site": {
+          "added_tracks": 26,
+          "removed_tracks": 20,
+          "added_hits": 0,
+          "lost_hits": 0
+        }
+      }
+    },
+    "sdv40": {
+      "n_scenes": 40,
+      "n_gt": 130,
+      "budget": {
+        "linked": 446,
+        "observations": 2265,
+        "pairs": 2260,
+        "survivors": 437,
+        "active_pairs": 2203
+      },
+      "methods": {
+        "base": {
+          "linked": {
+            "ap": 56.98684964398101,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.04967216157122,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.069309345538144,
+            "recall": 71.53846153846153,
+            "tp": 93,
+            "new": 14,
+            "lost": 6,
+            "candidates": 223
+          }
+        },
+        "depth": {
+          "linked": {
+            "ap": 57.09710694881595,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.155036674549066,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.42925970573085,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 15,
+            "lost": 6,
+            "candidates": 227
+          }
+        },
+        "depth_local": {
+          "linked": {
+            "ap": 57.89746480051063,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.87973038794393,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.860517368142865,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 15,
+            "lost": 6,
+            "candidates": 229
+          }
+        },
+        "full": {
+          "linked": {
+            "ap": 59.01342248825835,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 60.86220652686174,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 60.06267362123666,
+            "recall": 73.07692307692308,
+            "tp": 95,
+            "new": 16,
+            "lost": 6,
+            "candidates": 233
+          }
+        },
+        "local": {
+          "linked": {
+            "ap": 57.94447904232778,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.9192563606014,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.95646424204559,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 15,
+            "lost": 6,
+            "candidates": 228
+          }
+        },
+        "raw_base": {
+          "linked": {
+            "ap": 49.48340802960012,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 49.964043982088896,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 55.97720943716509,
+            "recall": 73.07692307692308,
+            "tp": 95,
+            "new": 16,
+            "lost": 6,
+            "candidates": 285
+          }
+        },
+        "raw_depth": {
+          "linked": {
+            "ap": 57.3906724942141,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.363075696089886,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.590248744421935,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 15,
+            "lost": 6,
+            "candidates": 233
+          }
+        },
+        "raw_depth_local": {
+          "linked": {
+            "ap": 57.585867774003496,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.61811715000152,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.61054894770832,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 15,
+            "lost": 6,
+            "candidates": 225
+          }
+        },
+        "raw_local": {
+          "linked": {
+            "ap": 56.9499408910907,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 58.41467005284049,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.28415889646927,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 15,
+            "lost": 6,
+            "candidates": 254
+          }
+        },
+        "raw_site": {
+          "linked": {
+            "ap": 58.3022239481726,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 59.94505656951906,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 59.76975693134297,
+            "recall": 73.07692307692308,
+            "tp": 95,
+            "new": 16,
+            "lost": 6,
+            "candidates": 243
+          }
+        },
+        "site": {
+          "linked": {
+            "ap": 58.249092074507956,
+            "recall": 72.3076923076923,
+            "tp": 94,
+            "new": 9,
+            "lost": 0,
+            "candidates": 828
+          },
+          "pre": {
+            "ap": 60.19932779667322,
+            "recall": 76.15384615384616,
+            "tp": 99,
+            "new": 18,
+            "lost": 4,
+            "candidates": 841
+          },
+          "final": {
+            "ap": 58.72800395197907,
+            "recall": 71.53846153846153,
+            "tp": 93,
+            "new": 14,
+            "lost": 6,
+            "candidates": 228
+          }
+        }
+      },
+      "paired_final": {
+        "full - base": {
+          "ap": [
+            1.993364275698518,
+            0.2998985428855489,
+            4.082801443283566
+          ],
+          "recall": [
+            1.5384615384615472,
+            0.0,
+            4.132373895696775
+          ]
+        },
+        "full - depth": {
+          "ap": [
+            1.6334139155058125,
+            0.09321415788171858,
+            3.605811558249852
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.702702702702709
+          ]
+        },
+        "full - depth_local": {
+          "ap": [
+            1.202156253093797,
+            0.11411556821752011,
+            2.74419808803122
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.702702702702709
+          ]
+        },
+        "full - local": {
+          "ap": [
+            1.1062093791910712,
+            -0.04377967447909263,
+            2.811951236477606
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.702702702702709
+          ]
+        },
+        "full - raw_base": {
+          "ap": [
+            4.085464184071576,
+            2.273130171710559,
+            6.905492095740533
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_depth": {
+          "ap": [
+            1.4724248768147277,
+            0.14046602223660312,
+            3.226386709347595
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.702702702702709
+          ]
+        },
+        "full - raw_depth_local": {
+          "ap": [
+            1.4521246735283455,
+            0.08923119584790218,
+            3.282030195966444
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.702702702702709
+          ]
+        },
+        "full - raw_local": {
+          "ap": [
+            1.7785147247673905,
+            0.5610326993445056,
+            3.3368698427507657
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.702702702702709
+          ]
+        },
+        "full - raw_site": {
+          "ap": [
+            0.2929166898936941,
+            -0.050491238826150565,
+            0.9272716901784747
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - site": {
+          "ap": [
+            1.3346696692575932,
+            0.025606166335602334,
+            3.0509966145963103
+          ],
+          "recall": [
+            1.5384615384615472,
+            0.0,
+            4.132373895696775
+          ]
+        },
+        "depth_local - local": {
+          "ap": [
+            -0.09594687390272583,
+            -0.46483825750141905,
+            0.2043351058019379
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "depth_local - depth": {
+          "ap": [
+            0.43125766241201546,
+            -0.30649037475864704,
+            1.111537502741353
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "site - depth": {
+          "ap": [
+            0.29874424624821927,
+            -0.615991358482472,
+            1.0045122182194266
+          ],
+          "recall": [
+            -0.7692307692307736,
+            -2.608695652173921,
+            0.0
+          ]
+        },
+        "local - base": {
+          "ap": [
+            0.8871548965074467,
+            0.09860096699237672,
+            1.9252983071509537
+          ],
+          "recall": [
+            0.7692307692307736,
+            0.0,
+            2.608695652173921
+          ]
+        }
+      },
+      "full_vs_control": {
+        "base": {
+          "added_tracks": 10,
+          "removed_tracks": 0,
+          "added_hits": 2,
+          "lost_hits": 0
+        },
+        "depth": {
+          "added_tracks": 7,
+          "removed_tracks": 1,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "depth_local": {
+          "added_tracks": 5,
+          "removed_tracks": 1,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "full": {
+          "added_tracks": 0,
+          "removed_tracks": 0,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "local": {
+          "added_tracks": 7,
+          "removed_tracks": 2,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_base": {
+          "added_tracks": 15,
+          "removed_tracks": 67,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_depth": {
+          "added_tracks": 3,
+          "removed_tracks": 3,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_depth_local": {
+          "added_tracks": 9,
+          "removed_tracks": 1,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_local": {
+          "added_tracks": 3,
+          "removed_tracks": 24,
+          "added_hits": 1,
+          "lost_hits": 0
+        },
+        "raw_site": {
+          "added_tracks": 1,
+          "removed_tracks": 11,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "site": {
+          "added_tracks": 5,
+          "removed_tracks": 0,
+          "added_hits": 2,
+          "lost_hits": 0
+        }
+      }
+    },
+    "dev10": {
+      "n_scenes": 10,
+      "n_gt": 31,
+      "budget": {
+        "linked": 88,
+        "observations": 379,
+        "pairs": 379,
+        "survivors": 85,
+        "active_pairs": 370
+      },
+      "methods": {
+        "base": {
+          "linked": {
+            "ap": 60.540023894862614,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 62.370887016048314,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.896458380329356,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 44
+          }
+        },
+        "depth": {
+          "linked": {
+            "ap": 60.540023894862614,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 62.370887016048314,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.896458380329356,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 42
+          }
+        },
+        "depth_local": {
+          "linked": {
+            "ap": 60.28093893499901,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 61.893842160805455,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.541586251263666,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 47
+          }
+        },
+        "full": {
+          "linked": {
+            "ap": 59.75806451612904,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 61.29765395894429,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.06725421408402,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 46
+          }
+        },
+        "local": {
+          "linked": {
+            "ap": 60.19363078317473,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 61.84587311204963,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.541586251263666,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 47
+          }
+        },
+        "raw_base": {
+          "linked": {
+            "ap": 51.059995871356314,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 51.75001078906002,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 57.49913165388049,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 51
+          }
+        },
+        "raw_depth": {
+          "linked": {
+            "ap": 60.28093893499901,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 61.820528377814256,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.72539288668322,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 47
+          }
+        },
+        "raw_depth_local": {
+          "linked": {
+            "ap": 60.540023894862614,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 62.370887016048314,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.836082323748364,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 42
+          }
+        },
+        "raw_local": {
+          "linked": {
+            "ap": 56.093977706880935,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 57.39964209819494,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 60.055695796256316,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 50
+          }
+        },
+        "raw_site": {
+          "linked": {
+            "ap": 58.558788881369516,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 59.768466300724356,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 61.23025719799913,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 48
+          }
+        },
+        "site": {
+          "linked": {
+            "ap": 60.360392295876174,
+            "recall": 64.51612903225806,
+            "tp": 20,
+            "new": 0,
+            "lost": 0,
+            "candidates": 138
+          },
+          "pre": {
+            "ap": 62.14307480860962,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 137
+          },
+          "final": {
+            "ap": 62.65227568832882,
+            "recall": 67.74193548387096,
+            "tp": 21,
+            "new": 1,
+            "lost": 0,
+            "candidates": 44
+          }
+        }
+      },
+      "paired_final": {
+        "full - base": {
+          "ap": [
+            -0.8292041662453329,
+            -2.3282291114479348,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - depth": {
+          "ap": [
+            -0.8292041662453329,
+            -2.3282291114479348,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - depth_local": {
+          "ap": [
+            -0.4743320371796429,
+            -1.6735077151970106,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - local": {
+          "ap": [
+            -0.4743320371796429,
+            -0.8699635748166125,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_base": {
+          "ap": [
+            4.568122560203534,
+            1.3484410566953284,
+            7.196800565954385
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_depth": {
+          "ap": [
+            -0.6581386725991933,
+            -1.6735077151970106,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_depth_local": {
+          "ap": [
+            -0.7688281096643408,
+            -2.287432939223764,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_local": {
+          "ap": [
+            2.0115584178277075,
+            0.19907076505943824,
+            3.778245946844599
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - raw_site": {
+          "ap": [
+            0.8369970160848936,
+            0.0,
+            1.8943649978656387
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full - site": {
+          "ap": [
+            -0.5850214742447974,
+            -1.3988137679314234,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "depth_local - local": {
+          "ap": [
+            0.0,
+            -0.48452388314335143,
+            0.9485183596294702
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "depth_local - depth": {
+          "ap": [
+            -0.35487212906569,
+            -0.9092285963010973,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "site - depth": {
+          "ap": [
+            -0.24418269200053544,
+            -1.040663801271799,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local - base": {
+          "ap": [
+            -0.35487212906569,
+            -1.6828071593957792,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full_vs_control": {
+        "base": {
+          "added_tracks": 6,
+          "removed_tracks": 4,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "depth": {
+          "added_tracks": 7,
+          "removed_tracks": 3,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "depth_local": {
+          "added_tracks": 3,
+          "removed_tracks": 4,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "full": {
+          "added_tracks": 0,
+          "removed_tracks": 0,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "local": {
+          "added_tracks": 2,
+          "removed_tracks": 3,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_base": {
+          "added_tracks": 8,
+          "removed_tracks": 13,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_depth": {
+          "added_tracks": 3,
+          "removed_tracks": 4,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_depth_local": {
+          "added_tracks": 5,
+          "removed_tracks": 1,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_local": {
+          "added_tracks": 2,
+          "removed_tracks": 6,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "raw_site": {
+          "added_tracks": 3,
+          "removed_tracks": 5,
+          "added_hits": 0,
+          "lost_hits": 0
+        },
+        "site": {
+          "added_tracks": 5,
+          "removed_tracks": 3,
+          "added_hits": 0,
+          "lost_hits": 0
+        }
+      }
+    }
+  }
+}

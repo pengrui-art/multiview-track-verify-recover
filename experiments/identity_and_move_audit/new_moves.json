@@ -1,0 +1,308 @@
+{
+  "comparison": "R5_D vs T1, full accuracy lists",
+  "threshold": "stacked IoU > 0.5",
+  "missing_iou": "No two-visit track in the final list for this scene.",
+  "splits": {
+    "test_varied": {
+      "counts": {
+        "before": 211,
+        "after": 238,
+        "gained": 36,
+        "lost": 9,
+        "moved_gained": 18,
+        "moved_lost": 9,
+        "typed_gained": 20,
+        "typed_lost": 17,
+        "typed_moved_gained": 3,
+        "typed_moved_lost": 17,
+        "scenes": 150,
+        "new_moves_credited_on_one_visit": 15,
+        "also_type_aware_hits": 0,
+        "any_two_visit_iou_above_threshold": 0
+      },
+      "newly_covered_moves": [
+        {
+          "scene": "bedroom_18_bedroom_19",
+          "gt": "3",
+          "credited_track": "4",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "cabinet_1_cabinet_2",
+          "gt": "1",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "kitchen_1_kitchen_2",
+          "gt": "2",
+          "credited_track": "5",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "kitchen_1_kitchen_2",
+          "gt": "3",
+          "credited_track": "6",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "kitchen_1_kitchen_3",
+          "gt": "3",
+          "credited_track": "4",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "kitchen_20_kitchen_21",
+          "gt": "2",
+          "credited_track": "5",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "kitchen_26_kitchen_27",
+          "gt": "1",
+          "credited_track": "0",
+          "credited_visits": 2,
+          "type_aware_hit": true,
+          "two_visit_tracks": 2,
+          "best_two_visit_iou": 0.6238794335455372
+        },
+        {
+          "scene": "kitchen_26_kitchen_27",
+          "gt": "3",
+          "credited_track": "3",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 2,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "kitchen_26_kitchen_27",
+          "gt": "4",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 2,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "kitchen_3_kitchen_5",
+          "gt": "2",
+          "credited_track": "8",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "kitchen_4_kitchen_5",
+          "gt": "3",
+          "credited_track": "3",
+          "credited_visits": 2,
+          "type_aware_hit": true,
+          "two_visit_tracks": 4,
+          "best_two_visit_iou": 0.5418488818509073
+        },
+        {
+          "scene": "living_room_25_living_room_26",
+          "gt": "0",
+          "credited_track": "0",
+          "credited_visits": 2,
+          "type_aware_hit": true,
+          "two_visit_tracks": 3,
+          "best_two_visit_iou": 0.6362874427686807
+        },
+        {
+          "scene": "living_room_25_living_room_26",
+          "gt": "3",
+          "credited_track": "9",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 3,
+          "best_two_visit_iou": 0.2361257068508232
+        },
+        {
+          "scene": "living_room_43_living_room_44",
+          "gt": "2",
+          "credited_track": "6",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 2,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "recreation_room_1_recreation_room_2",
+          "gt": "0",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "store_51_store_52",
+          "gt": "1",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "store_53_store_54",
+          "gt": "0",
+          "credited_track": "0",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "table_13_table_14",
+          "gt": "1",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        }
+      ]
+    },
+    "test_kitchen": {
+      "counts": {
+        "before": 118,
+        "after": 150,
+        "gained": 34,
+        "lost": 2,
+        "moved_gained": 11,
+        "moved_lost": 1,
+        "typed_gained": 25,
+        "typed_lost": 6,
+        "typed_moved_gained": 0,
+        "typed_moved_lost": 5,
+        "scenes": 100,
+        "new_moves_credited_on_one_visit": 11,
+        "also_type_aware_hits": 0,
+        "any_two_visit_iou_above_threshold": 0
+      },
+      "newly_covered_moves": [
+        {
+          "scene": "P01-20240202-161354_0014_P01-20240202-161948_0013",
+          "gt": "14",
+          "credited_track": "6",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "P01-20240204-121042_0031_P01-20240204-121042_0032",
+          "gt": "3",
+          "credited_track": "4",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "P01-20240204-130448_0004_P01-20240204-130448_0002",
+          "gt": "0",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "P02-20240209-184316_0009_P02-20240209-184316_0011",
+          "gt": "1",
+          "credited_track": "7",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "P02-20240211-111822_0010_P02-20240211-111822_0015",
+          "gt": "1",
+          "credited_track": "7",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "P04-20240413-145245_0010_P04-20240413-145245_0012",
+          "gt": "0",
+          "credited_track": "1",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 2,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "P04-20240413-151722_0028_P04-20240413-151722_0033",
+          "gt": "7",
+          "credited_track": "3",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        },
+        {
+          "scene": "P04-20240414-064514_0012_P04-20240414-064514_0014",
+          "gt": "1",
+          "credited_track": "6",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 2,
+          "best_two_visit_iou": 0.0005244702131299839
+        },
+        {
+          "scene": "P04-20240414-065311_0005_P04-20240414-065311_0012",
+          "gt": "4",
+          "credited_track": "10",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.0
+        },
+        {
+          "scene": "P04-20240414-065311_0016_P04-20240414-065311_0019",
+          "gt": "3",
+          "credited_track": "8",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 1,
+          "best_two_visit_iou": 0.00016877637130801687
+        },
+        {
+          "scene": "P04-20240414-162242_0000_P04-20240414-162242_0008",
+          "gt": "1",
+          "credited_track": "2",
+          "credited_visits": 1,
+          "type_aware_hit": false,
+          "two_visit_tracks": 0,
+          "best_two_visit_iou": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "status": "Post-main-evaluation controls on fixed test tracks.",
+  "source": "resume_cuda",
+  "seed": 2026,
+  "paired_scene_draws": 2000,
+  "input_sha256": "825916bfe5b01dd581feb4a61c69af4ef88561c937bf1c045c10162e8e44fa98",
+  "frozen_sha256": "8ed994906672ff6e939751e9d7f789d223ef6f37a1d7af2774bd8e976e160fea",
+  "evaluator_sha256": "1f3c63f12ffe01d312e3c38e6c39666824a20794b00ced94dd930bb4e30bc33e",
+  "splits": {
+    "varied": {
+      "n_scenes": 150,
+      "n_gt": 369,
+      "empty_gt": 8,
+      "metrics": {
+        "B0": {
+          "ap_pct": 24.006568509288712,
+          "p100_pct": 40,
+          "hits": 211,
+          "recall_pct": 57.18157181571816,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 1242,
+          "tie_at_100": false
+        },
+        "T1": {
+          "ap_pct": 37.76524424388935,
+          "p100_pct": 67,
+          "hits": 211,
+          "recall_pct": 57.18157181571816,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 1242,
+          "tie_at_100": false
+        },
+        "dual": {
+          "ap_pct": 29.613429448464068,
+          "p100_pct": 57,
+          "hits": 211,
+          "recall_pct": 57.18157181571816,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 1242,
+          "tie_at_100": false
+        },
+        "dual_support": {
+          "ap_pct": 38.77934264282066,
+          "p100_pct": 75,
+          "hits": 211,
+          "recall_pct": 57.18157181571816,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 1242,
+          "tie_at_100": false
+        }
+      },
+      "contrasts": {
+        "dual_support-dual": {
+          "diff_pp": 9.165913194356591,
+          "ci95_pp": [
+            5.707372161232542,
+            12.68184514072739
+          ]
+        },
+        "T1-dual_support": {
+          "diff_pp": -1.01409839893131,
+          "ci95_pp": [
+            -2.9863380033564133,
+            1.0537077091683484
+          ]
+        },
+        "T1-dual": {
+          "diff_pp": 8.151814795425281,
+          "ci95_pp": [
+            4.17341364268076,
+            12.593162728441088
+          ]
+        }
+      },
+      "inputs": {
+        "scenes": 150,
+        "tracks": 1242,
+        "observations": 3996,
+        "valid_crops": 3748,
+        "fallback": 248
+      },
+      "official": {
+        "dual": {
+          "scenes_evaluated": 150,
+          "duplicate_match_threshold": 1,
+          "per_frame_duplicate_threshold": 1,
+          "iou_threshold": 0.5,
+          "px_im_iou": 0.3703,
+          "obj_im_ap": 0.4632,
+          "obj_sc_ap_without_class": 0.2961,
+          "obj_sc_ap_with_class": 0.2405,
+          "obj_tp": 211,
+          "obj_fp": 1031,
+          "obj_fn": 158,
+          "not_predicted_scenes": 0,
+          "expected_scenes": 150,
+          "split": "test",
+          "set": "varied"
+        },
+        "dual_support": {
+          "scenes_evaluated": 150,
+          "duplicate_match_threshold": 1,
+          "per_frame_duplicate_threshold": 1,
+          "iou_threshold": 0.5,
+          "px_im_iou": 0.3703,
+          "obj_im_ap": 0.4949,
+          "obj_sc_ap_without_class": 0.3878,
+          "obj_sc_ap_with_class": 0.3202,
+          "obj_tp": 211,
+          "obj_fp": 1031,
+          "obj_fn": 158,
+          "not_predicted_scenes": 0,
+          "expected_scenes": 150,
+          "split": "test",
+          "set": "varied"
+        }
+      }
+    },
+    "kitchen": {
+      "n_scenes": 100,
+      "n_gt": 327,
+      "empty_gt": 0,
+      "metrics": {
+        "B0": {
+          "ap_pct": 12.069272109977074,
+          "p100_pct": 36,
+          "hits": 118,
+          "recall_pct": 36.08562691131498,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 948,
+          "tie_at_100": false
+        },
+        "T1": {
+          "ap_pct": 26.211534555408278,
+          "p100_pct": 68,
+          "hits": 118,
+          "recall_pct": 36.08562691131498,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 948,
+          "tie_at_100": false
+        },
+        "dual": {
+          "ap_pct": 17.718295578035196,
+          "p100_pct": 48,
+          "hits": 118,
+          "recall_pct": 36.08562691131498,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 948,
+          "tie_at_100": false
+        },
+        "dual_support": {
+          "ap_pct": 23.771500476897735,
+          "p100_pct": 61,
+          "hits": 118,
+          "recall_pct": 36.08562691131498,
+          "gained": 0,
+          "lost": 0,
+          "tracks": 948,
+          "tie_at_100": false
+        }
+      },
+      "contrasts": {
+        "dual_support-dual": {
+          "diff_pp": 6.053204898862539,
+          "ci95_pp": [
+            3.5126454763742605,
+            9.174491934476166
+          ]
+        },
+        "T1-dual_support": {
+          "diff_pp": 2.4400340785105428,
+          "ci95_pp": [
+            0.5561220461163161,
+            4.620147114827107
+          ]
+        },
+        "T1-dual": {
+          "diff_pp": 8.493238977373082,
+          "ci95_pp": [
+            5.0767706550049105,
+            12.448435476265656
+          ]
+        }
+      },
+      "inputs": {
+        "scenes": 100,
+        "tracks": 948,
+        "observations": 2630,
+        "valid_crops": 2514,
+        "fallback": 116
+      },
+      "official": {
+        "dual": {
+          "scenes_evaluated": 100,
+          "duplicate_match_threshold": 1,
+          "per_frame_duplicate_threshold": 1,
+          "iou_threshold": 0.5,
+          "px_im_iou": 0.194,
+          "obj_im_ap": 0.2404,
+          "obj_sc_ap_without_class": 0.1772,
+          "obj_sc_ap_with_class": 0.1379,
+          "obj_tp": 118,
+          "obj_fp": 830,
+          "obj_fn": 209,
+          "not_predicted_scenes": 0,
+          "expected_scenes": 100,
+          "split": "test",
+          "set": "kitchen"
+        },
+        "dual_support": {
+          "scenes_evaluated": 100,
+          "duplicate_match_threshold": 1,
+          "per_frame_duplicate_threshold": 1,
+          "iou_threshold": 0.5,
+          "px_im_iou": 0.194,
+          "obj_im_ap": 0.2612,
+          "obj_sc_ap_without_class": 0.2377,
+          "obj_sc_ap_with_class": 0.1853,
+          "obj_tp": 118,
+          "obj_fp": 830,
+          "obj_fn": 209,
+          "not_predicted_scenes": 0,
+          "expected_scenes": 100,
+          "split": "test",
+          "set": "kitchen"
+        }
+      }
+    }
+  }
+}

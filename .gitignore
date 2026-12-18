@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Large data, caches, and model weights (never commit)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.pkl
+*.npy
+*.npz
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar.gz
+cache/
+outputs/
+checkpoints/
+datasets/
