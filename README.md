@@ -33,11 +33,12 @@ This repository provides a **training-free, two-stage inference-time framework**
 
 | Method | Setup | SD-V Scene AP (%) | SD-V Pixel IoU (%) | SD-K Scene AP (%) | SD-K Pixel IoU (%) | Cached Runtime / Scene | Peak VRAM (Cached) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Local SceneDiff Baseline (`B0`) | Frozen | 24.01 | 37.33 | 12.07 | 21.11 | 0.20 ms | 0.00 GiB |
-| Dual-View Verification (Global + Local, no support) | Frozen 4B | 31.33 | 37.33 | 19.65 | 21.11 | 14.37 s | 15.41 GiB |
-| Local Verification + Track Support (`T1`) | Frozen 4B | 37.77 | 37.33 | 26.21 | 21.11 | 5.83 s | 9.84 GiB |
-| Full Pipeline (`R5_D`) | Frozen 4B | **40.79** | 38.45 | **31.95** | 21.59 | 69.74 s | 14.59 GiB |
-| Full Pipeline + Pixel Readout (`R5_D + P5`) | Frozen 4B | **40.79** | **40.82** | **31.95** | **23.51** | 69.74 s | 14.59 GiB |
+| Local SceneDiff Baseline (`B0`) | Frozen | 24.01 | 37.03 | 12.07 | 19.40 | 0.20 ms | 0.00 GiB |
+| Global + Local Verification (no support) | Frozen 4B | 29.61 | 37.03 | 17.72 | 19.40 | 14.37 s | 15.41 GiB |
+| Global + Local + Track Support | Frozen 4B | 38.78 | 37.03 | 23.77 | 19.40 | 14.37 s | 15.41 GiB |
+| Local Verification + Track Support (`T1`) | Frozen 4B | 37.77 | 37.03 | 26.21 | 19.40 | 5.83 s | 9.84 GiB |
+| Full Pipeline (`R5_D`, unfiltered pixel union) | Frozen 4B | **40.79** | **51.66** | **31.95** | 23.13 | 69.74 s | 14.59 GiB |
+| Full Pipeline + Decoupled Pixel Filter (`R5_D + P5`) | Frozen 4B | **40.79** | 48.50 | **31.95** | **37.85** | 69.74 s | 14.59 GiB |
 
 - **Zero-shot Cross-Dataset Transfer on RC-3D (100 pairs, 200 boxes, Table 7)**: `B0` 58.88% $\rightarrow$ `T1` 62.31% (+3.43 pt, 95% CI [1.36, 5.31]) $\rightarrow$ `R5_D` **63.03%** (+4.15 pt over `B0`, preserving all 148/148 matched GT boxes while pruning 582 false-positive boxes).
 - **Instance Identity & Move Audit (Section 5.9)**: Across 250 SceneDiff test scenes, `R5_D` increases matched changed instances from `211` $\rightarrow$ `238` on SD-V (`+36 / -9`) and `118` $\rightarrow$ `150` on SD-K (`+34 / -2`), yielding a net gain of **+59 matched objects** (`+70` gained, `-11` lost). All `26` newly credited single-visit move detections have `0/26` two-visit candidates exceeding the 0.5 IoU threshold.
