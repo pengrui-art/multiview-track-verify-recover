@@ -1,4 +1,4 @@
-"""Post-hoc check of Sec. 5.8. Only read the frozen accuracy runs and labels.
+"""Post-hoc check of Sec. 5.9. Only read the frozen accuracy runs and labels.
 For every newly covered move, search all final two-visit tracks, even duplicates.
 """
 import json

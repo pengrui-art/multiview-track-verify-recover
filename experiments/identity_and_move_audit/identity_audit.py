@@ -8,6 +8,8 @@ import argparse
 import json
 from pathlib import Path
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "table4_5_validation"))
 from validation_replay import (SD, BASE, REC, EXTRA, REF, OUT, DATA, ARGS, em,
                                masks, signature, VIDEOS)
 
@@ -122,4 +124,4 @@ if __name__ == '__main__':
             out[('test_' if test else 'val_')+split]=run(split, test, details)
             if args.details:
                 args.details.write_text(json.dumps(details))
-    (OUT/'identity_audit.json').write_text(json.dumps(out,indent=2)+'\n')
+    Path(__file__).resolve().with_name('identity_audit.json').write_text(json.dumps(out,indent=2)+'\n')

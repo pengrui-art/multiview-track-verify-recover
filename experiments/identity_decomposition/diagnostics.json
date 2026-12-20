@@ -1,0 +1,218 @@
+{
+  "varied": {
+    "pooled_ap_percent": {
+      "B0": 24.00657,
+      "Local": 26.84179,
+      "Support": 35.79424,
+      "T1": 37.76524,
+      "Full": 40.7882,
+      "Type_T1": 30.62956,
+      "Type_Full": 28.28521
+    },
+    "coverage": {
+      "agnostic": {
+        "gt": 369,
+        "T1": 211,
+        "Full": 238,
+        "gained": 36,
+        "lost": 9
+      },
+      "typed": {
+        "gt": 369,
+        "T1": 187,
+        "Full": 190,
+        "gained": 20,
+        "lost": 17
+      },
+      "typed_move": {
+        "gt": 177,
+        "T1": 71,
+        "Full": 57,
+        "gained": 3,
+        "lost": 17
+      },
+      "typed_nonmove": {
+        "gt": 192,
+        "T1": 116,
+        "Full": 133,
+        "gained": 17,
+        "lost": 0
+      }
+    },
+    "paired_bootstrap_ci95_pp": {
+      "T1 - B0": [
+        9.3376791,
+        18.5000328
+      ],
+      "T1 - Local": [
+        7.1298252,
+        15.4944452
+      ],
+      "T1 - Support": [
+        0.6652469,
+        3.1980371
+      ],
+      "Full - T1": [
+        -0.4977668,
+        7.2800803
+      ],
+      "Type_Full - Type_T1": [
+        -5.4933933,
+        0.5215109
+      ],
+      "agnostic recall change": [
+        3.3991934,
+        11.4363695
+      ],
+      "typed recall change": [
+        -2.5143196,
+        4.200122
+      ],
+      "typed_move recall change": [
+        -12.5,
+        -3.3519553
+      ],
+      "typed_nonmove recall change": [
+        4.7120419,
+        13.3013136
+      ]
+    }
+  },
+  "kitchen": {
+    "pooled_ap_percent": {
+      "B0": 12.06927,
+      "Local": 18.77997,
+      "Support": 23.37894,
+      "T1": 26.21153,
+      "Full": 31.94806,
+      "Type_T1": 20.60637,
+      "Type_Full": 22.83048
+    },
+    "coverage": {
+      "agnostic": {
+        "gt": 327,
+        "T1": 118,
+        "Full": 150,
+        "gained": 34,
+        "lost": 2
+      },
+      "typed": {
+        "gt": 327,
+        "T1": 102,
+        "Full": 121,
+        "gained": 25,
+        "lost": 6
+      },
+      "typed_move": {
+        "gt": 114,
+        "T1": 25,
+        "Full": 20,
+        "gained": 0,
+        "lost": 5
+      },
+      "typed_nonmove": {
+        "gt": 213,
+        "T1": 77,
+        "Full": 101,
+        "gained": 25,
+        "lost": 1
+      }
+    },
+    "paired_bootstrap_ci95_pp": {
+      "T1 - B0": [
+        10.2369517,
+        18.0265262
+      ],
+      "T1 - Local": [
+        4.3727212,
+        10.5442992
+      ],
+      "T1 - Support": [
+        1.4678605,
+        4.1913837
+      ],
+      "Full - T1": [
+        1.7986628,
+        10.2396214
+      ],
+      "Type_Full - Type_T1": [
+        -1.4535543,
+        6.6787872
+      ],
+      "agnostic recall change": [
+        6.2299951,
+        13.5596742
+      ],
+      "typed recall change": [
+        2.3645668,
+        9.7637103
+      ],
+      "typed_move recall change": [
+        -8.1641017,
+        -0.9708738
+      ],
+      "typed_nonmove recall change": [
+        6.6977671,
+        16.7365437
+      ]
+    },
+    "num_distinct_capture_ids": 177,
+    "group_size_counts": {
+      "3": 6,
+      "1": 60,
+      "2": 11
+    },
+    "shared_capture_bootstrap_ci95_pp": {
+      "T1 - B0": [
+        10.3019979,
+        17.93947
+      ],
+      "T1 - Local": [
+        4.6448225,
+        10.532959
+      ],
+      "T1 - Support": [
+        1.545988,
+        4.0054882
+      ],
+      "Full - T1": [
+        2.0041803,
+        9.5581752
+      ],
+      "Type_Full - Type_T1": [
+        -1.1698366,
+        6.0450387
+      ],
+      "agnostic recall change": [
+        6.2299388,
+        13.2745581
+      ],
+      "typed recall change": [
+        2.1535714,
+        9.5641551
+      ],
+      "typed_move recall change": [
+        -8.0656059,
+        -1.0201505
+      ],
+      "typed_nonmove recall change": [
+        6.3719655,
+        16.1297366
+      ]
+    },
+    "by_participant": {
+      "P01": {
+        "n_pairs": 40,
+        "stage2_gain_pp": 11.084
+      },
+      "P02": {
+        "n_pairs": 30,
+        "stage2_gain_pp": 4.889
+      },
+      "P04": {
+        "n_pairs": 30,
+        "stage2_gain_pp": 3.461
+      }
+    }
+  }
+}

@@ -27,12 +27,9 @@ export MKL_NUM_THREADS=4
 export OPENBLAS_NUM_THREADS=4
 export CUDA_DEVICE_ORDER=PCI_BUS_ID
 
-GPUS=(
-  "GPU-bac42734-86ed-f602-4f2a-eae90a7b8f98"
-  "GPU-3852683e-8650-6cc1-15e5-be3621050b0e"
-  "GPU-f8e95ff6-b9b0-f80c-1bd5-f5af69141a44"
-  "GPU-a7079cb7-1652-24b9-aff1-060f056df592"
-)
+# Set SCENEDIFF_GPUS to four comma-separated device indices or UUIDs.
+IFS=',' read -r -a GPUS <<< "${SCENEDIFF_GPUS:-0,1,2,3}"
+[[ "${#GPUS[@]}" -eq 4 ]] || { echo "Expected four GPU IDs" >&2; exit 2; }
 
 mkdir -p \
   "$EXP/outputs/stageA" \

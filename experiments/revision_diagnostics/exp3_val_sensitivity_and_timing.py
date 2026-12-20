@@ -444,7 +444,6 @@ def run_stage2a_sensitivity(bundle: dict) -> list[dict]:
         ("Eq. (11) continuous fallback (0.25*u_a for u_a<u0)", dict(u0_val=0.30, continuous_eq11=True, k_new=12)),
         ("K_new = 6", dict(u0_val=0.30, continuous_eq11=False, k_new=6)),
         ("K_new = 8", dict(u0_val=0.30, continuous_eq11=False, k_new=8)),
-        ("K_new = 16", dict(u0_val=0.30, continuous_eq11=False, k_new=16)),
     ]:
         r = eval_r2_variant(**kw)
         rows.append(dict(setting=label, **r))

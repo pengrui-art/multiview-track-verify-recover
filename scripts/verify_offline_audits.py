@@ -35,6 +35,25 @@ def verify_identity_and_moves() -> None:
     assert (sdv_b0, sdv_r5) == (211, 238), f"Unexpected SD-V hits: {(sdv_b0, sdv_r5)}"
     assert (sdk_b0, sdk_r5) == (118, 150), f"Unexpected SD-K hits: {(sdk_b0, sdk_r5)}"
 
+    matches = json.loads(
+        (ROOT / "experiments/identity_decomposition/matches.json").read_text()
+    )
+    for split, pairs in matches.items():
+        gains = set()
+        for scene, pair in pairs.items():
+            pre = {t[3] for t in pair["T1"]}
+            post = {t[3] for t in pair["Full"]}
+            gains.update((scene, gt) for gt in post - pre if gt and pair["gt"][gt] == 1)
+        rows = nm["splits"]["test_" + split]["newly_covered_moves"]
+        assert gains == {(r["scene"], r["gt"]) for r in rows}
+        for r in rows:
+            tracks = pairs[r["scene"]]["Full"]
+            hit = max((t for t in tracks if t[3] == r["gt"]), key=lambda t: t[1])
+            assert (hit[0], hit[2] + 1) == (r["credited_track"], r["credited_visits"])
+            if hit[2] == 0:
+                assert not any(t[4] == r["gt"] for t in tracks)
+                assert (r["best_two_visit_iou"] or 0) <= 0.5
+
     c_v = nm["splits"]["test_varied"]["counts"]
     c_k = nm["splits"]["test_kitchen"]["counts"]
     total_gained = c_v["gained"] + c_k["gained"]
@@ -71,14 +90,29 @@ def verify_rc3d_summary() -> None:
     assert abs(t1 - 62.310584) < 1e-4
     assert abs(full - 63.027825) < 1e-4
     assert rc["results"]["B0"]["Both"]["tp"] == 148
+    assert rc["results"]["T1"]["Both"]["tp"] == 148
     assert rc["results"]["Full"]["Both"]["tp"] == 148
+    from hashlib import sha256
+    folder = ROOT / "experiments/table7_rc3d_transfer"
+    manifest = (folder / "freeze.json").read_bytes()
+    assert sha256(manifest).hexdigest() == rc["audit"]["freeze_hash"]
+    for name in ("B0", "T1", "Full"):
+        key = f"frozen/{name}.jsonl"
+        data = (folder / key).read_bytes()
+        assert sha256(data).hexdigest() == json.loads(manifest)["sha256"]["outputs/" + key]
+        assert len({json.loads(line)["id"] for line in data.splitlines()}) == 100
     print(
         f"PASS: RC-3D Both AP50 (%) = B0 {b0:.2f} -> T1 {t1:.2f} -> R5_D {full:.2f} "
-        f"(148/148 GT boxes preserved across 100 pairs)."
+        f"(148 of 200 GT boxes matched across 100 pairs)."
     )
 
 
 def main() -> None:
+    if not __debug__:
+        raise SystemExit("Audits require Python assertions. Disable -O and PYTHONOPTIMIZE.")
+    for name in ("replay", "ap_accounting", "localization"):
+        run_step(f"Tables 2–4: {name}", [sys.executable, f"{name}.py"],
+                 ROOT / "experiments/identity_decomposition")
     run_step(
         "Table 3: Same-Model Dual-View Verification Control Audit",
         [sys.executable, "table2_audit.py"],

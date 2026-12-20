@@ -1,9 +1,10 @@
 """Reproduce nine AP50 measurements with Python 3.10+ and the source archive. No external packages."""
 from pathlib import Path
 import hashlib, sys, json, tarfile
-root=Path(__file__).resolve().parents[1]
-out=root/'outputs'
-arc=Path(sys.argv[1]) if len(sys.argv)>1 else root/'data/rc3d.tar'
+out = Path(__file__).resolve().parents[2] / "experiments/table7_rc3d_transfer"
+if len(sys.argv) != 2:
+    raise SystemExit("Usage: python3 src/rc3d_transfer/replay_portable.py /path/to/rc3d.tar")
+arc = Path(sys.argv[1])
 def sha(p):
     h=hashlib.sha256()
     with p.open('rb') as f:
@@ -15,8 +16,9 @@ audit=json.loads((out/'freeze.json').read_text())
 preds={}
 for a in audit['arms']:
     key=f'outputs/frozen/{a}.jsonl'
-    assert sha(root/key)==audit['sha256'][key]
-    rows=[json.loads(x) for x in (root/key).read_text().splitlines()]
+    pool = out / 'frozen' / (a + '.jsonl')
+    assert sha(pool)==audit['sha256'][key]
+    rows=[json.loads(x) for x in pool.read_text().splitlines()]
     preds[a]={r['id']:r['pred'] for r in rows}
     assert len(preds[a])==len(rows)==100
 def hit(x,y):
@@ -36,7 +38,9 @@ with tarfile.open(arc,'r:') as tf:
                 x,y,w,h=ann['bbox']
                 gt[k].append([round(1000*u/im[s]) for u,s in zip([x,y,x+w,y+h],['width','height']*2)])
 ref=json.loads((out/'rc3d_summary.json').read_text())['results']
+hit_sets = {}
 for a,arm in preds.items():
+    hit_sets[a] = set()
     assert arm.keys()==gt.keys()
     for key,views in [('Both',[1,2]),('Present',[1]),('Absent',[2])]:
         flat=[]
@@ -45,6 +49,8 @@ for a,arm in preds.items():
                 found=False
                 for q in sorted((q for q in arm[k] if q['video']==v),key=lambda q:-q['conf']):
                     ok=not found and hit(q['bbox_2d'],gt[k][v-1])
+                    if ok:
+                        hit_sets[a].add((k, v))
                     found |= ok
                     flat.append((q['conf'],ok))
         flat.sort(key=lambda r:-r[0])
@@ -57,4 +63,4 @@ for a,arm in preds.items():
         ap=acc*100/(len(views)*len(gt))
         assert abs(ap-ref[a][key]['ap50_pct'])<1e-10 and tp==ref[a][key]['tp']
         print(f'{a:6s} {key:8s} AP50 {ap:.4f}   TP {tp:3d}   FP {len(flat)-tp:3d}')
-
+assert hit_sets['B0'] == hit_sets['T1'] == hit_sets['Full']

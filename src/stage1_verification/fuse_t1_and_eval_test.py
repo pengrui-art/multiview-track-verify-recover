@@ -341,7 +341,12 @@ def main():
             "SceneDiff_B0": "Pi3 + SAM ViT-H + DINOv3 ViT-H/16+ (2.440B)",
             "Qwen3.5-4B_zeroshot": "/data3/pengrui/models/Qwen/Qwen3.5-4B (4.539B, enable_thinking=False, --full, NO LoRA)",
         },
-        "val_replay_verification": json.loads((ROOT / "outputs/val_replay_check/val_replay_verification.json").read_text()),
+        # A fresh test run has no historical validation cache for the parity check.
+        "val_replay_verification": (
+            json.loads(val_report.read_text()) if
+            (val_report := ROOT / "outputs/val_replay_check/val_replay_verification.json").is_file()
+            else None
+        ),
         "splits": {},
     }
 

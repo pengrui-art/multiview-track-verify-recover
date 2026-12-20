@@ -1,0 +1,26 @@
+{
+  "varied_AP": {
+    "gained": 5.50055,
+    "lost": -1.40678,
+    "retained": -1.07081,
+    "total": 3.02296
+  },
+  "varied_Type_AP": {
+    "gained": 2.47451,
+    "lost": -2.75313,
+    "retained": -2.06572,
+    "total": -2.34435
+  },
+  "kitchen_AP": {
+    "gained": 5.81945,
+    "lost": -0.47476,
+    "retained": 0.39183,
+    "total": 5.73652
+  },
+  "kitchen_Type_AP": {
+    "gained": 3.78515,
+    "lost": -1.27816,
+    "retained": -0.28288,
+    "total": 2.22412
+  }
+}

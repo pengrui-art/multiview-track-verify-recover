@@ -10,7 +10,8 @@ import sys
 import numpy as np
 
 OUT = Path(__file__).resolve().parent
-BENCH = OUT.parents[1] / 'benchmark'
+import os
+BENCH = Path(os.environ.get('SCENEDIFF_BENCH', OUT.parents[2] / 'benchmark'))
 BASE = BENCH / 'results/pr_ext'
 DATA = BENCH / 'data/raw/scenediff/scenediff_benchmark'
 SD = BASE / 'scenediff_official'

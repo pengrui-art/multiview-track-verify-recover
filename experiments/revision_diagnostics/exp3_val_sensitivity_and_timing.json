@@ -407,17 +407,6 @@
       }
     },
     {
-      "setting": "K_new = 16",
-      "varied": {
-        "ap": 59.24,
-        "hits": 114
-      },
-      "kitchen": {
-        "ap": 33.08,
-        "hits": 72
-      }
-    },
-    {
       "setting": "Within-visit graph (tau_d=0.25, tau_f=0.65)",
       "varied": {
         "new_tracks": 541,
