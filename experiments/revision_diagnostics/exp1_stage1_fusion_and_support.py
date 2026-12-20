@@ -2,11 +2,11 @@
 """Tier B Experiment 1 (CPU-only, exact official SceneDiff evaluator parity):
 1. Stage 1 theoretical & data-driven fusion rules on Val (50 SD-V, 55 SD-K) and Test (150 SD-V, 100 SD-K):
    - B0 (base only)
-   - T1 (Eq. 9, Shafer-discounted belief product)
+   - T1 verification with track support (Eq. 10)
    - DS-Combine (Dempster's rule combining base mass with Shafer-discounted VLM mass)
    - Val-fitted L2-regularized log-odds / logistic meta-fusion (fit strictly on 105 val scenes, evaluated on 250 test scenes)
 2. Support normalization & two-visit move-track penalty analysis on Test (250 scenes, Scene AP + Type AP + move ranks):
-   - Per-visit normalized support r_{p,v} = L_{p,v} / T_v (Eq. 9)
+   - Per-visit normalized support r_{p,v} = L_{p,v} / T_v (Eq. 7)
    - Unnormalized raw frame count L_{p,v}
    - Total-video normalized (L_{p,1}+L_{p,2}) / (T_1+T_2)
    - Capped two-visit sum min(1, r_{p,1}+r_{p,2})
@@ -318,7 +318,7 @@ def main():
     # 3. Evaluate all methods on val and test with paired bootstrap vs T1
     methods = [
         ("b0", "Local SceneDiff (B0)"),
-        ("t1", "T1: Shafer-discounted belief product (Eq. 9)"),
+        ("t1", "T1: verification with track support (Eq. 10)"),
         ("ds_norm", "Dempster combination (normalized base + discounted VLM)"),
         ("ds_clip", "Dempster combination (clipped base + discounted VLM)"),
         ("log_meta", "Val-fitted L2 logistic meta-fusion"),

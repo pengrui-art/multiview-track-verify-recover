@@ -2,10 +2,10 @@
 """Tier B Experiment 3 (CPU-only, exact official SceneDiff evaluator parity):
 1. Exact Stage 2 preparation timing breakdown from table7_stages.csv (250 test scenes).
 2. Hyperparameter sensitivity sweep across ALL 105 validation scenes (50 SD-V + 55 SD-K):
-   - Stage 2a: u_0, continuous Eq. (11) fallback, K_new, (tau_d, tau_f) coverage/AP
+   - Stage 2a: u_0, alternative weight below u_0, K_new, (tau_d, tau_f) coverage/AP
    - Stage 2b: utility exponents beta, gamma_conf, tau_U, lambda_A, mu_A, eta_bg, clip range, candidate cap
 3. Data-driven Stage 2b meta-fusion baseline (Major #3.1): L2-regularized logistic regression over
-   (log s_p, log E_p, log K_p, log C_p, delta_p^0, delta_p) evaluated via 5-fold scene CV on validation
+   (log s_p, log E_p, log K_p, log C_p, delta_p) evaluated via 5-fold scene CV on validation
    AND transferred zero-leakage to all 250 test scenes.
 4. Zero-change abstention threshold check on SD-V validation (50 scenes, 2 unchanged).
 """
@@ -353,7 +353,7 @@ def eval_stage2b_split(items: list[dict], **kwargs) -> tuple[float, float, int, 
 
 
 def run_stage2a_sensitivity(bundle: dict) -> list[dict]:
-    """Sweep Stage 2a parameters on ALL 105 val scenes: u_0, continuous Eq. (11), K_new, (tau_d, tau_f) R1 coverage."""
+    """Sweep Stage 2a parameters on ALL 105 val scenes: u_0, the weight below u_0, K_new, (tau_d, tau_f) R1 coverage."""
     # Load frozen val R1/R3/R4 proposals + VLM scores
     props_by_group = {}
     scores_by_group = {}
@@ -371,9 +371,9 @@ def run_stage2a_sensitivity(bundle: dict) -> list[dict]:
         r4_s_path = sdir / (f"{pref}_r4_scores.jsonl" if grp != "sdv40" else "sdv40_r4_scores.jsonl")
         scores_by_group[grp] = dict(r1=c2.load_scores(r1_s_path), r4=c2.load_scores(r4_s_path))
 
-    # 1. Sweep u_0, continuous Eq. (11), and K_new on R2 (scored linked tracks before completion)
+    # 1. Sweep u_0, the weight below u_0, and K_new on R2 (scored linked tracks before completion)
     #    using exact same R1 candidates & VLM scores so ZERO unqueried bias!
-    def eval_r2_variant(u0_val=0.30, continuous_eq11=False, k_new=12):
+    def eval_r2_variant(u0_val=0.30, use_quarter_visibility=False, k_new=12):
         res = {}
         for sp in ("varied", "kitchen"):
             all_s, all_tp = [], []
@@ -413,7 +413,7 @@ def run_stage2a_sensitivity(bundle: dict) -> list[dict]:
                         vis_sh = float(reg["cf_vis_share"])
                         chg_ev = float(reg["cf_change_ev"])
                         if vis_sh < u0_val:
-                            cf_gate = (0.25 * vis_sh) if continuous_eq11 else (0.25 * (vis_sh / max(u0_val, 1e-6)))
+                            cf_gate = (0.25 * vis_sh) if use_quarter_visibility else (0.25 * (vis_sh / max(u0_val, 1e-6)))
                         else:
                             cf_gate = vis_sh * (0.25 + 0.75 * chg_ev)
                         s2 = float(reg["c0_raw"]) * p_pl * cf_gate * (0.5 + 0.5 * float(tr["repro_score"])) * float(r_v)
@@ -438,12 +438,12 @@ def run_stage2a_sensitivity(bundle: dict) -> list[dict]:
 
     rows = []
     for label, kw in [
-        ("R2 baseline (u0=0.30, K_new=12)", dict(u0_val=0.30, continuous_eq11=False, k_new=12)),
-        ("u0 = 0.20", dict(u0_val=0.20, continuous_eq11=False, k_new=12)),
-        ("u0 = 0.40", dict(u0_val=0.40, continuous_eq11=False, k_new=12)),
-        ("Eq. (11) continuous fallback (0.25*u_a for u_a<u0)", dict(u0_val=0.30, continuous_eq11=True, k_new=12)),
-        ("K_new = 6", dict(u0_val=0.30, continuous_eq11=False, k_new=6)),
-        ("K_new = 8", dict(u0_val=0.30, continuous_eq11=False, k_new=8)),
+        ("R2 baseline (u0=0.30, K_new=12)", dict(u0_val=0.30, use_quarter_visibility=False, k_new=12)),
+        ("u0 = 0.20", dict(u0_val=0.20, use_quarter_visibility=False, k_new=12)),
+        ("u0 = 0.40", dict(u0_val=0.40, use_quarter_visibility=False, k_new=12)),
+        ("Low visibility: 0.25*u_a for u_a<u0", dict(u0_val=0.30, use_quarter_visibility=True, k_new=12)),
+        ("K_new = 6", dict(u0_val=0.30, use_quarter_visibility=False, k_new=6)),
+        ("K_new = 8", dict(u0_val=0.30, use_quarter_visibility=False, k_new=8)),
     ]:
         r = eval_r2_variant(**kw)
         rows.append(dict(setting=label, **r))

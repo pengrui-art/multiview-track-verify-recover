@@ -374,7 +374,7 @@
       }
     },
     {
-      "setting": "Eq. (11) continuous fallback (0.25*u_a for u_a<u0)",
+      "setting": "Low visibility: 0.25*u_a for u_a<u0",
       "varied": {
         "ap": 59.24,
         "hits": 114

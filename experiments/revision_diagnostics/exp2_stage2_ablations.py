@@ -378,7 +378,7 @@ def run_deconfounded_selector(sc_feat: dict, d4: dict, obj_masks: dict, contrast
                               use_marginal_area: bool, use_m0_sel: bool, use_mp_rescore: bool,
                               allow_fallback: bool = True):
     """Unified parameterized selector allowing exact independent toggling of:
-    - use_marginal_area: False -> R5_orig fixed tau=0.09 & 1+3*a_mean; True -> Eq. (15) tau+1.5*da & 1+4*da
+    - use_marginal_area: False -> R5_orig fixed tau=0.09 & 1+3*a_mean; True -> marginal area da (Eq. 16), tau+1.5*da & 1+4*da
     - use_m0_sel: False -> m_p^0 = 1.0 & no rescue/neg-cut; True -> exact fixed-ref m_p^0, rescue & neg-cut
     - use_mp_rescore: False -> final score = s_p; True -> final score = m_p * s_p
     - allow_fallback: False -> allows empty scene prediction (zero-change abstention)

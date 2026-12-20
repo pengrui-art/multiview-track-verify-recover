@@ -42,7 +42,7 @@
         }
       },
       "t1": {
-        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "label": "T1: verification with track support (Eq. 10)",
         "scene_ap": {
           "ap_a": 55.3559,
           "ap_b": 55.3559,
@@ -251,7 +251,7 @@
         }
       },
       "t1": {
-        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "label": "T1: verification with track support (Eq. 10)",
         "scene_ap": {
           "ap_a": 31.4346,
           "ap_b": 31.4346,
@@ -460,7 +460,7 @@
         }
       },
       "t1": {
-        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "label": "T1: verification with track support (Eq. 10)",
         "scene_ap": {
           "ap_a": 37.7652,
           "ap_b": 37.7652,
@@ -669,7 +669,7 @@
         }
       },
       "t1": {
-        "label": "T1: Shafer-discounted belief product (Eq. 9)",
+        "label": "T1: verification with track support (Eq. 10)",
         "scene_ap": {
           "ap_a": 26.2115,
           "ap_b": 26.2115,
